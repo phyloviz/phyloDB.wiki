@@ -1,1 +1,1 @@
-![](https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png)
+<img src="https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png" width=75% height=75%>
