@@ -1,1 +1,1 @@
-<img src="https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png" width=75% height=75%>
+<img src="https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png" width=50% height=50% align="center">
