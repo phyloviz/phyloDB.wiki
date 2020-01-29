@@ -1,0 +1,1 @@
+![](https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png)
