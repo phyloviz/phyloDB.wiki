@@ -1,45 +1,101 @@
 # Taxon
 **GET _/taxons_** <br />
 ----
-* **Description:** Get all taxonomic units.
-* **Success Response:**<br />
-  *  **Code:** 200 OK <br />
-  *  **Content:** `[{"id": "salmonella", "description": "description"}]`<br />
-      * id (_String_): required <br />
-      * description (_String_): Optional <br />
+**Description:** Obtain all taxonomic units.
+
+**Request:**
+  * **Query String:**
+    * page (_Optional_, _Integer_)
+
+**Success Response:**
+  * **Code:** 200 OK
+  * **Content Type:** application/json
+  * **Content Schema:** Array of objects where each one contains:
+    * id (_Required_, _String_)
+    * description (_Optional_, _String_)
+  *  **Content Example:** `[{"id": "salmonella", "description": "description"}]`
+
+**Authorization:** _User_
 
 **GET _/taxons/{taxon}_** <br />
 ----
-* **Description:** Get a specific taxonomic unit.
-* **URI Params**
-  * taxon: _String_
-* **Success Response:**<br />
-  *  **Code:** 200 Ok <br />
-  *  **Content:** `{"id": "salmonella", "description": "description"}`<br />
-      * id (_String_): required <br />
-      * description (_String_): Optional <br />
-* **Error Response:**
-  * **Code:** 400 Bad Request <br />
-  * **Content:** `{ message : "error message" }`
-      * message (_String_): required <br />
-OR
-  * **Code:** 404 Not Found <br />
-  * **Content:** `{ message : "error message" }`
-      * message (_String_): required <br />
+**Description:** Obtain a specific taxonomic unit.
+
+**Request:**
+  * **URI Params:**
+    * taxon: _String_
+
+**Success Response:**
+  * **Code:** 200 Ok
+  * **Content Type:** application/json
+  * **Content Schema:** Object that contains:
+    * id (_Required_, _String_)
+    * description (_Optional_, _String_)
+  *  **Content Example:** `{"id": "salmonella", "description": "description"}`
+* **Error Responses:**
+  * 400 Bad Request <br />
+  * 404 Not Found <br />
+
+**Authorization:** _User_
 
 **POST _/taxons_** <br />
 ----
-* **Description:** Create a taxonomic unit.
-* **Success Response:**<br />
-  *  **Code:** 201 Created <br />
-* **Error Response:**
-  * **Code:** 400 Bad Request <br />
-  * **Content:** `{ message : "error message" }`
-      * message (_String_): required <br />
-OR
-  * **Code:** 401 Unauthorized <br />
-  * **Content:** `{ message : "error message" }`
-      * message (_String_): required <br />
+**Description:** Create a taxonomic unit.
+
+**Request:**
+  * **Content Type:** application/json
+  * **Content Schema:** Object that contains:
+    * id (_Required_, _String_)
+    * description (_Optional_, _String_)
+  * **Content Example:** `{"id": "salmonella", "description": "description"}`
+
+**Success Response:**
+  * **Code:** 201 Created 
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Authorization:** _Admin_
+
+**PUT _/taxons/{taxon}_** <br />
+----
+**Description:** Update a taxonomic unit.
+
+**Request:**
+  * **URI Params:**
+    * taxon: _String_
+  * **Content Type:** application/json
+  * **Content Schema:** Object that contains:
+    * id (_Required_, _String_)
+    * description (_Optional_, _String_)
+  * **Content Example:** `{"id": "salmonella", "description": "description"}`
+
+**Success Response:**
+  * **Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Authorization:** _Admin_
+
+**DELETE _/taxons/{taxon}_** <br />
+----
+**Description:** Remove a taxonomic unit.
+
+**Request:**
+  * **URI Params:**
+    * taxon: _String_
+
+**Success Response:**
+  * **Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Authorization:** _Admin_
 
 # Locus
 # Allele
