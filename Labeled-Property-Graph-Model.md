@@ -26,7 +26,6 @@
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Schema identifier.
   * description (_String_) - Schema description.
-  * tag (_String_) - Schema version.
 * Relations:
   * HAS (To: Locus) - Expresses which loci compose this schema.
     * Properties: 
