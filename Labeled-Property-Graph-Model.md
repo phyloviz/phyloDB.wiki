@@ -21,7 +21,7 @@
 ## Allele
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Allele identifier.
-  * sequence (_String_) - Allele description.
+  * sequence (_String_) - Allele sequence.
 ## Schema
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Schema identifier.
