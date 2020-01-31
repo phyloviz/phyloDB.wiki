@@ -25,7 +25,7 @@
 **Request:**
   * **URI Params:** 
     * dataset (_UUID_)
-    * profile (_String_)
+    * analysis (_String_)
   * **Query String:** format (_Optional_, _Integer_)
   * **Headers:**
     * **Accept:** application/json, application/octet-stream
