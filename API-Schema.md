@@ -39,7 +39,7 @@
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}/schemas/{schema}/loci** <br />
+**GET _/taxons/{taxon}/schemas/{schema}/loci_** <br />
 ----
 **Description:** Obtain the loci which compose the schema.
 
