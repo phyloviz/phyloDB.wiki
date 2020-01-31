@@ -4,8 +4,7 @@
 
 **Request:**
   * **URI Params:** taxon (_String_)
-  * **Query String:**
-    * page (_Optional_, _Integer_)
+  * **Query String:** * page (_Optional_, _Integer_)
 
 **Success Response:**
   * **Status Code:** 200 OK
