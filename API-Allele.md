@@ -53,8 +53,8 @@
     * taxon (_String_)
     * locus (_String_)
   * **Content Type:** application/json
-  * **Description:** Allele with the respective id and sequence.
-  * **Example:** `{"id": "1", "sequence": "ACTGATGA"}`
+  * **Description:** Allele with the respective id and sequence. If it is a private allele must include the project id
+  * **Example:** `{"id": "1", "sequence": "ACTGATGA", "project_id": "8f4d82c1-3533-4950-be54-858b60841eb5"}`
 
 **Success Response:**
   * **Status Code:** 201 Created 
