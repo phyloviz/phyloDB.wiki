@@ -3,6 +3,7 @@
   * [[Taxon|API-Taxon]]
   * [[Locus|API-Locus]]
   * [[Allele|API-Allele]]
+  * [[Schema|API-Schema]]
   * [[Dataset|API-Dataset]]
   * [[Profile|API-Profile]]
   * [[Isolate|API-Isolate]]
