@@ -35,6 +35,25 @@
 
 **Role:** _User_
 
+**GET _/datasets/{dataset}/schemas_** <br />
+----
+**Description:** Obtain the schema which the dataset follows.
+
+**Request:**
+  * **URI Params:** dataset (_UUID_)
+
+**Success Response:**
+  * **Status Code:** 200 Ok
+  * **Content Type:** application/json
+  * **Description:** A schema containing the respective id, description.
+  * **Example:** `{"id": "MLST", "description": "description"}`
+
+* **Error Responses:**
+  * 400 Bad Request <br />
+  * 401 Unauthorized <br />
+
+**Role:** _User_
+
 **POST _/datasets_** <br />
 ----
 **Description:** Create a dataset.
