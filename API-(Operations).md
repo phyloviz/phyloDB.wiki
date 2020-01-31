@@ -7,7 +7,7 @@
   * [[Datasets|API-Datasets]]
   * [[Profiles|API-Profiles]]
   * [[Isolates|API-Isolates]]
-  * [[Ancillaries|API-Ancillaries]]
+  * [[Ancillary|API-Ancillary]]
   * [[Analyses|API-Analyses]]
   * [[Visualizations|API-Visualizations]]
   * [[Projects|API-Projects]]
