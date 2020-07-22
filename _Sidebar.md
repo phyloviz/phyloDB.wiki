@@ -1,17 +1,17 @@
-[Architecture]()
+**Architecture**
 * [Data Model](https://github.com/Brunovski/PhyloDB/wiki/Labeled-Property-Graph-Model)
 * [Decomposition]()
 * [Client-Server]()
 * [Deployment]()
 
-[Deployment]()
+**Deployment**
 * [Database]()
 * [Application]()
 
-[Authentication]()
+**Authentication**
 * [Authentication]()
 
-[API]()
+**API**
 * [Users]()
 * [Projects]()
 * [Taxons]()
