@@ -1,6 +1,6 @@
 # Graph Model
 <p align="center">
-  <img src="https://github.com/Brunovski/PhyloDB/blob/master/docs/data%20model/graph_model.png" width=70% height=70%>
+  <img src="https://github.com/Brunovski/PhyloDB/blob/master/wiki/graph_model.png" width=70% height=70%>
 </p>
 
 ***
