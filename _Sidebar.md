@@ -12,5 +12,15 @@ Authentication
 * [Authentication]()
 
 API
+* [Users]()
+* [Projects]()
 * [Taxons]()
 * [Locus]()
+* [Alleles]()
+* [Schemas]()
+* [Datasets]()
+* [Profiles]()
+* [Isolates]()
+* [Inferences]()
+* [Visualizations]()
+* [Jobs]()
