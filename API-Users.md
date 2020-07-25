@@ -66,8 +66,6 @@
     * user (_String_)
   * **Query String:**
     * provider (_String_)
-  * **Accept:**
-    * ?
   * **Example:** 
 ```
 ?
