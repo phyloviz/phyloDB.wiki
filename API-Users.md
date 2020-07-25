@@ -23,6 +23,8 @@
 **Error Responses:**
   * 400 Bad Request
 
+**Role:** Any ?
+
 **GET _/users/{user}_**
 ----
 **Description:** ?
@@ -50,6 +52,8 @@
 
 **Error Responses:**
   * 404 Not Found
+
+**Role:** Any ?
 
 **PUT _/users/{user}_**
 ----
