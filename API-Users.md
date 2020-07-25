@@ -22,6 +22,7 @@
 
 **Error Responses:**
   * 400 Bad Request
+  * 401 Unauthorized
 
 **Role:** Any ?
 
@@ -52,6 +53,7 @@
 
 **Error Responses:**
   * 404 Not Found
+  * 401 Unauthorized
 
 **Role:** Any ?
 
