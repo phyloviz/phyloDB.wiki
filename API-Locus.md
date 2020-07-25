@@ -7,8 +7,6 @@
     * ?
   * **Query String:**
     * ?
-  * **Accept:**
-    * ?
   * **Example:**
 ```
 ?
