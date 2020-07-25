@@ -68,7 +68,7 @@
 ```
 
 **Success Response:**
-  * **Status Code:** 201 No Content
+  * **Status Code:** 204 No Content
 
 **Error Responses:**
   * 400 Bad Request
@@ -91,7 +91,7 @@
 ```
 
 **Success Response:**
-  * **Status Code:** 201 No Content
+  * **Status Code:** 204 No Content
 
 **Error Responses:**
   * 400 Bad Request
