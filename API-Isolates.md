@@ -7,6 +7,17 @@
   * **Query String:** page (_Optional_, _Integer_)
   * **Headers:**
     * **Accept:** application/json, application/octet-stream
+  * **Example:** 
+```
+curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provider=google'
+     --header 'Content: application/json'
+     --header 'Content-Type: application/json'
+     --header 'Authorization: Bearer {Authorization Token}
+     --data-raw '{
+         "id": "bbacilliformis",
+         "description": "demo2"
+     }'
+```
 
 **Success Response:**
   * **Status Code:** 200 OK
