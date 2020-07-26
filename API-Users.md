@@ -21,8 +21,8 @@ curl --location --request GET 'http://localhost:8080/users?provider=google'
 ?
 ```
   * **Example:** 
-```
-[{"email": "example1@gmail.com", "provider": "google", "version": 1}, {"email": "example2@gmail.com", "provider": "google", "version": 2}, ...]
+```json
+[{"email": "example1@gmail.com", "provider": "google", "version": 1}, {"email": "example2@gmail.com", "provider": "google", "version": 2}]
 ```
 
 **Error Responses:**
@@ -57,13 +57,13 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
 ?
 ```
   * **Example:** 
-```
+```json
 {
    "email": "example1@gmail.com", 
    "provider": "google", 
    "version": 1,
    "deprecated": false,
-   "role": user
+   "role": "user"
 }
 ```
 
