@@ -1,6 +1,6 @@
 **GET _/users_**
 ----
-**Description:** Retrieves the specified page of Users
+**Description:** Retrieves the specified page of users
 
 **Request:**
   * **Query String:**
