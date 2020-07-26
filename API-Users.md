@@ -1,5 +1,6 @@
 **GET /users**
 ----
+
 **Description:** Retrieves the specified page of users
 
 **Request:**
