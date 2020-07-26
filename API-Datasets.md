@@ -59,6 +59,31 @@
 
 **Role:** _User_
 
+**PUT _/projects/{project}/datasets/{dataset}_**
+----
+**Description:** Updates the specified dataset
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+  * **Content Type:**
+    * application/json
+  * **Content:** An object with the dataset information
+  * **Example:** 
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
 **POST _/projects/{project}/datasets_**
 ----
 **Description:** Creates the specified project
@@ -85,30 +110,6 @@
    "id": "b0145762-abb8-438b-a8a7-5800a633668a"
 }
 ```
-
-**Error Responses:**
-  * 400 Bad Request
-  * 401 Unauthorized
-
-**Role:** _User_
-
-**PUT _/projects/{project}/datasets/{dataset}_**
-----
-**Description:** Updates the specified dataset
-
-**Request:**
-  * **URI Params:**
-    * project (_String_) Project identifier
-    * dataset (_String_) Dataset identifier
-  * **Content Type:**
-    * application/json
-  * **Example:** 
-```
-?
-```
-
-**Success Response:**
-  * **Status Code:** 204 No Content
 
 **Error Responses:**
   * 400 Bad Request
