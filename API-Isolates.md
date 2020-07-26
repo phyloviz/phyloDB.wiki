@@ -18,6 +18,10 @@
   * **Content:** A list of objects with the resumed information of the isolates
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -50,6 +54,10 @@
   * **Content:** An object with the information of the isolate
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -101,8 +109,13 @@
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
     * isolate (_String_) Isolate identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -125,6 +138,9 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
@@ -155,6 +171,9 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
