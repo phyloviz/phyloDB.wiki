@@ -37,7 +37,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Query String:**
     * version (_Integer_, _Optional_) Version of the locus information. Default value is the current version
   * **Example:**
@@ -75,7 +75,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Content Type:**
     * application/json
   * **Example:**
@@ -105,7 +105,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
