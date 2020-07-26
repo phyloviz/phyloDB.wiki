@@ -1,1 +1,200 @@
-todo
+**GET _/projects/{project}/datasets/{dataset}/profiles_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** A list of objects with the resumed information of the profiles
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**GET _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+----
+**Description:** Retrieves the specified profile
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+    * profile (_String_) Profile identifier
+  * **Query String:**
+    * version (_Integer_, _Optional_) Version of the profile information. Default value is the current version
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** An object with the information of the profile
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 404 Not Found
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**GET _/projects/{project}/datasets{dataset}/profiles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** ?
+  * **Content Type:**
+    * text/plain
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**PUT _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+----
+**Description:** Stores the specified profile
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+    * profile (_String_) Profile identifier
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**PUT _/projects/{project}/datasets{dataset}/profiles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+  * **Content Type:**
+    * multipart/form-data
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**POST _/projects/{project}/datasets{dataset}/profiles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+  * **Content Type:**
+    * multipart/form-data
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**DELETE _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+----
+**Description:** Deprecates the specified allele
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+    * dataset (_String_) Dataset identifier
+    * profile (_String_) Profile identifier
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 401 Unauthorized
+
+**Role:** _User_
