@@ -1,4 +1,4 @@
-**GET _/projects/{project}/datasets/{dataset}/profiles_**
+**GET /projects/{project}/datasets/{dataset}/profiles**
 ----
 **Description:** ?
 
@@ -33,7 +33,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+**GET /projects/{project}/datasets{dataset}/profiles/{profile}**
 ----
 **Description:** Retrieves the specified profile
 
@@ -69,7 +69,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/profiles/files_**
+**GET /projects/{project}/datasets{dataset}/profiles/files**
 ----
 **Description:** ?
 
@@ -100,7 +100,7 @@
 
 **Role:** _User_
 
-**PUT _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+**PUT /projects/{project}/datasets{dataset}/profiles/{profile}**
 ----
 **Description:** Stores the specified profile
 
@@ -132,7 +132,7 @@
 
 **Role:** _User_
 
-**PUT _/projects/{project}/datasets{dataset}/profiles/files_**
+**PUT /projects/{project}/datasets{dataset}/profiles/files**
 ----
 **Description:** ?
 
@@ -170,7 +170,7 @@
 
 **Role:** _User_
 
-**POST _/projects/{project}/datasets{dataset}/profiles/files_**
+**POST /projects/{project}/datasets{dataset}/profiles/files**
 ----
 **Description:** ?
 
@@ -208,7 +208,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/datasets{dataset}/profiles/{profile}_**
+**DELETE /projects/{project}/datasets{dataset}/profiles/{profile}**
 ----
 **Description:** Deprecates the specified profile
 
