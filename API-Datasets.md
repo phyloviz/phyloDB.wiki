@@ -17,6 +17,10 @@
   * **Content:** A list of objects with the resumed information of the datasets
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
@@ -48,6 +52,10 @@
   * **Content:** An object with the information of the dataset
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
@@ -67,9 +75,13 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Content:** An object with the dataset information
   * **Content Type:**
     * application/json
-  * **Content:** An object with the dataset information
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
@@ -91,9 +103,13 @@
 **Request:**
   * **URI Params:**
     * project (_String_) Project identifier
+  * **Content:** An object with the dataset information
   * **Content Type:**
     * application/json
-  * **Content:** An object with the dataset information
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
