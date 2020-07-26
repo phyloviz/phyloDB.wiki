@@ -16,6 +16,10 @@ curl --location --request GET 'http://localhost:8080/users?provider=google'
   * **Content:** A list of objects with the resumed information of the users
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 [{"email": "example1@gmail.com", "provider": "google", "version": 1}, {"email": "example2@gmail.com", "provider": "google", "version": 2}, ...]
@@ -48,6 +52,10 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
   * **Content:** An object with the information of the user
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 {
@@ -76,6 +84,10 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
     * provider (_String_) Provider which the user registered with
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 curl --location --request PUT 'http://localhost:8080/users/example1@gmail.com?provider=google'
