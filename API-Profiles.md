@@ -142,7 +142,7 @@
     * dataset (_String_) Dataset identifier
   * **Query String:**
     * private_alleles (_Boolean_, _Optional_) Indicates if the alleles are private. Default value is false
-    * file (_File_, _Optional_) File that contains the profiles
+    * file (_File_) File that contains the profiles
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
@@ -180,7 +180,7 @@
     * dataset (_String_) Dataset identifier
   * **Query String:**
     * private_alleles (_Boolean_, _Optional_) Indicates if the alleles are private. Default value is false
-    * file (_File_, _Optional_) File that contains the profiles
+    * file (_File_) File that contains the profiles
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
