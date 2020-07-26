@@ -179,7 +179,7 @@
 
 **DELETE _/projects/{project}/datasets{dataset}/profiles/{profile}_**
 ----
-**Description:** Deprecates the specified allele
+**Description:** Deprecates the specified profile
 
 **Request:**
   * **URI Params:**
