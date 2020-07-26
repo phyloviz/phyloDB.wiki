@@ -78,6 +78,9 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * format (_String_, _Optional_) Format of the inference tree
+    * file (_File_, _Optional_) File that contains the inference tree
   * **Content:**  An object with an id to identify the created inference
   * **Content Type:**
     * application/json
