@@ -116,7 +116,6 @@ curl --location --request DELETE 'http://localhost:8080/users/example1@gmail.com
   * **Status Code:** 204 No Content
 
 **Error Responses:**
-  * 400 Bad Request
   * 401 Unauthorized
 
 **Role:** _Admin_
