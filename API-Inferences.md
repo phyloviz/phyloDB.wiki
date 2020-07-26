@@ -18,6 +18,10 @@
   * **Content:** A list of objects with the resumed information of the inferences
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -50,6 +54,10 @@
   * **Content:** An object with the information of the inference
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -70,9 +78,13 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Content:**  An object with an id to identify the created inference
   * **Content Type:**
     * application/json
-  * **Content:**  An object with an id to identify the created inference
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
