@@ -24,8 +24,8 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
 ?
 ```
   * **Example:**
-```
-[{"id": "ftsZ", "version": 1}, {"id": "flaA", "version": 2}, ...]
+```json
+[{"id": "ftsZ", "version": 1}, {"id": "flaA", "version": 2}]
 ```
 
 **Error Responses:**
@@ -61,7 +61,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ?
 ```
   * **Example:**
-```
+```json
 {
    "id": "ftsZ", 
    "version": 1,
