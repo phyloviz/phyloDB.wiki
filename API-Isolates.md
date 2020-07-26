@@ -23,7 +23,7 @@
 ?
 ```
   * **Example:**
-```
+```json
 ?
 ```
 
@@ -59,7 +59,7 @@
 ?
 ```
   * **Example:**
-```
+```json
 ?
 ```
 
@@ -153,8 +153,12 @@
   * **Status Code:** 200 OK
   * **Content Type:**
     * application/json
-  * **Example:**
+  * **Schema:** 
 ```
+?
+```
+  * **Example:**
+```json
 ?
 ```
 
@@ -178,6 +182,10 @@
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -188,7 +196,7 @@
   * **Content Type:**
     * application/json
   * **Example:**
-```
+```json
 ?
 ```
 
