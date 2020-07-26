@@ -1,4 +1,4 @@
-**GET _/taxons/{taxon}/loci_**
+**GET /taxons/{taxon}/loci**
 ----
 **Description:** Retrieves the specified page of loci
 
@@ -34,7 +34,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}/loci/{locus}_**
+**GET /taxons/{taxon}/loci/{locus}**
 ----
 **Description:** Retrieves the specified locus
 
@@ -76,7 +76,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**PUT _/taxons/{taxon}/loci/{locus}_**
+**PUT /taxons/{taxon}/loci/{locus}**
 ----
 **Description:** Stores the specified locus
 
@@ -111,7 +111,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _Admin_
 
-**DELETE _/taxons/{taxon}/loci/{locus}_**
+**DELETE /taxons/{taxon}/loci/{locus}**
 ----
 **Description:** Deprecates the specified locus
 
