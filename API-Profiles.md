@@ -109,6 +109,8 @@
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
     * profile (_String_) Profile identifier
+  * **Query String:**
+    * private_alleles (_Boolean_, _Optional_) Indicates if the alleles are private. Default value is false
   * **Content:** ?
   * **Content Type:**
     * application/json
@@ -138,6 +140,8 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * private_alleles (_Boolean_, _Optional_) Indicates if the alleles are private. Default value is false
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
@@ -173,6 +177,8 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Query String:**
+    * private_alleles (_Boolean_, _Optional_) Indicates if the alleles are private. Default value is false
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
