@@ -1,4 +1,4 @@
-**GET _/projects_**
+**GET /projects**
 ----
 **Description:** Retrieves the specified page of projects
 
@@ -32,7 +32,7 @@ curl --location --request GET 'http://localhost:8080/projects?provider=google'
 
 **Role:** _User_
 
-**GET _/projects/{project}_**
+**GET /projects/{project}**
 ----
 **Description:** Retrieves the specified project
 
@@ -76,7 +76,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **Role:** _User_
 
-**POST _/projects_**
+**POST /projects**
 ----
 **Description:** Creates the specified project
 
@@ -123,7 +123,7 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
 
 **Role:** _User_
 
-**PUT _/projects/{project}_**
+**PUT /projects/{project}**
 ----
 **Description:** Updates the specified project
 
@@ -160,7 +160,7 @@ curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b
 
 **Role:** _User_
 
-**DELETE _/projects/{project}_**
+**DELETE /projects/{project}**
 ----
 **Description:** Deprecates the specified project
 
