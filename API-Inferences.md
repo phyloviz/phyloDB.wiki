@@ -1,4 +1,4 @@
-**GET _/projects/{project}/datasets/{dataset}/inferences_**
+**GET /projects/{project}/datasets/{dataset}/inferences**
 ----
 **Description:** ?
 
@@ -33,7 +33,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/inferences/{inference}_**
+**GET /projects/{project}/datasets{dataset}/inferences/{inference}**
 ----
 **Description:** Retrieves the specified inference
 
@@ -70,7 +70,7 @@
 **Role:** _User_
 
 
-**POST _/projects/{project}/datasets{dataset}/inferences_**
+**POST /projects/{project}/datasets{dataset}/inferences**
 ----
 **Description:** Creates the specified inference
 
@@ -102,7 +102,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/datasets{dataset}/inferences/{inference}_**
+**DELETE /projects/{project}/datasets{dataset}/inferences/{inference}**
 ----
 **Description:** Deprecates the specified inference
 
