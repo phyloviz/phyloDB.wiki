@@ -31,7 +31,7 @@
 
 **GET _/projects/{project}/datasets{dataset}/inferences/{inference}_**
 ----
-**Description:** Retrieves the specified profile
+**Description:** Retrieves the specified inference
 
 **Request:**
   * **URI Params:**
