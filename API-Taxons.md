@@ -111,7 +111,6 @@ curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis?pr
   * **Status Code:** 204 No Content
 
 **Error Responses:**
-  * 400 Bad Request
   * 401 Unauthorized
 
 **Role:** _Admin_
