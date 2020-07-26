@@ -22,8 +22,8 @@ curl --location --request GET 'http://localhost:8080/projects?provider=google'
 ?
 ```
   * **Example:** 
-```
-[{"id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", "version": 1}, {"id": "62c8bab8-f4d4-4248-a646-d2b1dd50af8b", "version": 2}, ...]
+```json
+[{"id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", "version": 1}, {"id": "62c8bab8-f4d4-4248-a646-d2b1dd50af8b", "version": 2}]
 ```
 
 **Error Responses:**
@@ -58,7 +58,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ?
 ```
   * **Example:** 
-```
+```json
 {
    "id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", 
    "version": 1,
@@ -66,7 +66,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
    "name": "Example Project",
    "visibility": "private",
    "description": "Example project",
-   "users": [{"email": "example1@gmail.com", "provider": "google"}, {"email": "example2@gmail.com", "provider": "google"}, ...]
+   "users": [{"email": "example1@gmail.com", "provider": "google"}, {"email": "example2@gmail.com", "provider": "google"}]
 }
 ```
 
@@ -111,7 +111,7 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
 ?
 ```
   * **Example:** 
-```
+```json
 {
    "id": "b0145762-abb8-438b-a8a7-5800a633668a"
 }
