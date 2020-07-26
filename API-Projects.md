@@ -156,7 +156,6 @@ curl --location --request DELETE 'http://localhost:8080/projects/b0145762-abb8-4
   * **Status Code:** 204 No Content
 
 **Error Responses:**
-  * 400 Bad Request
   * 401 Unauthorized
 
 **Role:** _User_
