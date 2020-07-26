@@ -141,6 +141,7 @@
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus(_String_) Locus identifier
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
@@ -176,6 +177,7 @@
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus(_String_) Locus identifier
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
