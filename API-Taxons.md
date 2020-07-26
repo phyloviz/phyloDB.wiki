@@ -22,8 +22,8 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
 ?
 ```
   * **Example:** 
-```
-[{"id": "bbacilliformis", "version": 1}, {"id": "spneumoniae", "version": 2}, ...]
+```json
+[{"id": "bbacilliformis", "version": 1}, {"id": "spneumoniae", "version": 2}]
 ```
 
 **Error Responses:**
@@ -58,7 +58,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 ?
 ```
   * **Example:** 
-```
+```json
 {
    "id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", 
    "version": 1,
