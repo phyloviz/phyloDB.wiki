@@ -19,6 +19,10 @@
   * **Content:** A list of objects with the resumed information of the visualizations
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -50,6 +54,10 @@
   * **Content:** An object with the information of the visualization
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
