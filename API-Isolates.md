@@ -140,6 +140,7 @@
     * dataset (_String_) Dataset identifier
   * **Query String:**
     * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
+    * file (_File_, _Optional_) File that contains the isolates
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
@@ -173,6 +174,7 @@
     * dataset (_String_) Dataset identifier
   * **Query String:**
     * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
+    * file (_File_, _Optional_) File that contains the isolates
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
