@@ -82,6 +82,7 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
     * user (_String_) User email
   * **Query String:**
     * provider (_String_) Provider which the user registered with
+  * **Content:** ?
   * **Content Type:**
     * application/json
   * **Schema:** 
