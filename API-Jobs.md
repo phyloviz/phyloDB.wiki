@@ -17,6 +17,10 @@
   * **Content:** A list of objects with the information of the jobs
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -38,6 +42,10 @@
   * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -48,6 +56,10 @@
   * **Content:** An object with the identifiers to track the job and the analysis to be created, either inference or visualization
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
