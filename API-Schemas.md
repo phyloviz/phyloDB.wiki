@@ -17,6 +17,10 @@
   * **Content:** A list of objects with the resumed information of the schemas
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
@@ -48,6 +52,10 @@
   * **Content:** An object with the information of the schema
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
@@ -67,8 +75,13 @@
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * schema(_String_) Schema identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 ?
