@@ -1,4 +1,4 @@
-**GET _/users_**
+**GET /users**
 ----
 **Description:** Retrieves the specified page of users
 
@@ -31,7 +31,7 @@ curl --location --request GET 'http://localhost:8080/users?provider=google'
 
 **Role:** _User_
 
-**GET _/users/{user}_**
+**GET /users/{user}**
 ----
 **Description:** Retrieves the specified user
 
@@ -73,7 +73,7 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
 
 **Role:** _User_
 
-**PUT _/users/{user}_**
+**PUT /users/{user}**
 ----
 **Description:** Stores the specified user
 
@@ -110,7 +110,7 @@ curl --location --request PUT 'http://localhost:8080/users/example1@gmail.com?pr
 
 **Role:** _Admin_
 
-**DELETE _/users/{user}_**
+**DELETE /users/{user}**
 ----
 **Description:** Deprecates the specified user
 
