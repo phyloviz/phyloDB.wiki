@@ -1,4 +1,4 @@
-**GET _/projects/{project}/datasets/{dataset}/isolates_**
+**GET /projects/{project}/datasets/{dataset}/isolates**
 ----
 **Description:** ?
 
@@ -33,7 +33,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/isolates/{isolate}_**
+**GET /projects/{project}/datasets{dataset}/isolates/{isolate}**
 ----
 **Description:** Retrieves the specified profile
 
@@ -69,7 +69,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/isolates/files_**
+**GET /projects/{project}/datasets{dataset}/isolates/files**
 ----
 **Description:** ?
 
@@ -100,7 +100,7 @@
 
 **Role:** _User_
 
-**PUT _/projects/{project}/datasets{dataset}/isolates/{isolate}_**
+**PUT /projects/{project}/datasets{dataset}/isolates/{isolate}**
 ----
 **Description:** Stores the specified isolate
 
@@ -130,7 +130,7 @@
 
 **Role:** _User_
 
-**PUT _/projects/{project}/datasets{dataset}/isolates/files_**
+**PUT /projects/{project}/datasets{dataset}/isolates/files**
 ----
 **Description:** ?
 
@@ -164,7 +164,7 @@
 
 **Role:** _User_
 
-**POST _/projects/{project}/datasets{dataset}/isolates/files_**
+**POST /projects/{project}/datasets{dataset}/isolates/files**
 ----
 **Description:** ?
 
@@ -198,7 +198,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/datasets{dataset}/isolates/{isolate}_**
+**DELETE /projects/{project}/datasets{dataset}/isolates/{isolate}**
 ----
 **Description:** Deprecates the specified isolate
 
