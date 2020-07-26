@@ -19,6 +19,10 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
   * **Content:** A list of objects with the resumed information of the loci
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 [{"id": "ftsZ", "version": 1}, {"id": "flaA", "version": 2}, ...]
@@ -52,6 +56,10 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Content:** An object with the information of the locus
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 {
@@ -76,8 +84,13 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus (_String_) Locus identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
