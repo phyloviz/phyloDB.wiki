@@ -18,6 +18,10 @@
   * **Content:** A list of objects with the resumed information of the profiles
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -50,6 +54,10 @@
   * **Content:** An object with the information of the profile
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -101,8 +109,13 @@
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
     * profile (_String_) Profile identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -125,6 +138,7 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
@@ -136,6 +150,10 @@
   * **Status Code:** 200 OK
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -155,6 +173,7 @@
   * **URI Params:**
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
+  * **Content:** ?
   * **Content Type:**
     * multipart/form-data
   * **Example:**
@@ -166,6 +185,10 @@
   * **Status Code:** 200 OK
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
