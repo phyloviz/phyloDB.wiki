@@ -19,6 +19,10 @@
   * **Content:** A list of objects with the resumed information of the alleles
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -52,6 +56,10 @@
   * **Content:** An object with the information of the allele
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -104,8 +112,13 @@
     * taxon (_String_) Taxon identifier
     * locus(_String_) Locus identifier
     * allele (_String_) Allele identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -137,8 +150,13 @@
 
 **Success Response:**
   * **Status Code:** 200 OK
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
@@ -167,8 +185,13 @@
 
 **Success Response:**
   * **Status Code:** 200 OK
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:**
 ```
 ?
