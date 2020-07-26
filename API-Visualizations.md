@@ -1,4 +1,4 @@
-**GET _/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations_**
+**GET /projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations**
 ----
 **Description:** ?
 
@@ -34,7 +34,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets{dataset}/inferences/{inference}/visualizations/{visualization}_**
+**GET /projects/{project}/datasets{dataset}/inferences/{inference}/visualizations/{visualization}**
 ----
 **Description:** Retrieves the specified visualization
 
@@ -69,7 +69,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/datasets{dataset}/inferences/{inference}/visualizations/{visualization}_**
+**DELETE /projects/{project}/datasets{dataset}/inferences/{inference}/visualizations/{visualization}**
 ----
 **Description:** Deprecates the specified visualization
 
