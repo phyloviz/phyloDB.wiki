@@ -1,4 +1,4 @@
-**GET _/taxons/{taxon}/schemas_**
+**GET /taxons/{taxon}/schemas**
 ----
 **Description:** Retrieves the specified page of schemas
 
@@ -32,7 +32,7 @@
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}/schemas/{schema}_**
+**GET /taxons/{taxon}/schemas/{schema}**
 ----
 **Description:** Retrieves the specified schema
 
@@ -67,7 +67,7 @@
 
 **Role:** _User_
 
-**PUT _/taxons/{taxon}/schemas/{schema}_**
+**PUT /taxons/{taxon}/schemas/{schema}**
 ----
 **Description:** Stores the specified taxon
 
@@ -96,7 +96,7 @@
 
 **Role:** _Admin_
 
-**DELETE _/taxons/{taxon}/schemas/{schema}_**
+**DELETE /taxons/{taxon}/schemas/{schema}**
 ----
 **Description:** Deprecates the specified schema
 
