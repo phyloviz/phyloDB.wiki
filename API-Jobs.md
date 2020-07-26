@@ -1,4 +1,4 @@
-**GET _/projects/{project}/jobs_**
+**GET /projects/{project}/jobs**
 ----
 **Description:** ?
 
@@ -32,7 +32,7 @@
 
 **Role:** _User_
 
-**POST _/projects/{project}/jobs_**
+**POST /projects/{project}/jobs**
 ----
 **Description:** Creates the specified job
 
@@ -71,7 +71,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/jobs/{job}_**
+**DELETE /projects/{project}/jobs/{job}**
 ----
 **Description:** Removes the specified job
 
