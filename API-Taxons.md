@@ -1,4 +1,4 @@
-**GET _/taxons_**
+**GET /taxons**
 ----
 **Description:** Retrieves the specified page of taxons
 
@@ -32,7 +32,7 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}_**
+**GET /taxons/{taxon}**
 ----
 **Description:** Retrieves the specified taxon
 
@@ -73,7 +73,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 
 **Role:** _User_
 
-**PUT _/taxons/{taxon}_**
+**PUT /taxons/{taxon}**
 ----
 **Description:** Stores the specified taxon
 
@@ -107,7 +107,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provi
 
 **Role:** _Admin_
 
-**DELETE _/taxons/{taxon}_**
+**DELETE /taxons/{taxon}**
 ----
 **Description:** Deprecates the specified taxon
 
