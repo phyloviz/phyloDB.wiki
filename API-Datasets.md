@@ -1,4 +1,4 @@
-**GET _/projects/{project}/datasets_**
+**GET /projects/{project}/datasets**
 ----
 **Description:** Retrieves the specified page of datasets
 
@@ -32,7 +32,7 @@
 
 **Role:** _User_
 
-**GET _/projects/{project}/datasets/{dataset}_**
+**GET /projects/{project}/datasets/{dataset}**
 ----
 **Description:** Retrieves the specified dataset
 
@@ -67,7 +67,7 @@
 
 **Role:** _User_
 
-**PUT _/projects/{project}/datasets/{dataset}_**
+**PUT /projects/{project}/datasets/{dataset}**
 ----
 **Description:** Updates the specified dataset
 
@@ -96,7 +96,7 @@
 
 **Role:** _User_
 
-**POST _/projects/{project}/datasets_**
+**POST /projects/{project}/datasets**
 ----
 **Description:** Creates the specified project
 
@@ -133,7 +133,7 @@
 
 **Role:** _User_
 
-**DELETE _/projects/{project}/datasets/{dataset}_**
+**DELETE /projects/{project}/datasets/{dataset}**
 ----
 **Description:** Deprecates the specified dataset
 
