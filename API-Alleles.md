@@ -141,6 +141,8 @@
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus(_String_) Locus identifier
+  * **Query String:**
+    * file (_File_) File that contains the alleles
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
@@ -177,6 +179,8 @@
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus(_String_) Locus identifier
+  * **Query String:**
+    * file (_File_) File that contains the alleles
   * **Content:** ?
   * **Content Type:**
     * multipart/form-data
