@@ -121,7 +121,7 @@
   * **Content Type:**
     * application/json
   * **Example:** 
-```
+```json
 {
    "id": "b0145762-abb8-438b-a8a7-5800a633668a"
 }
