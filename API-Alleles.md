@@ -1,1 +1,203 @@
-todo
+**GET _/taxons/{taxon}/loci/{locus}/alleles_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+  * **Query String:**
+    * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
+    * project (_String_, _Optional_) Project identifier. Default value is null
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** A list of objects with the resumed information of the alleles
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**GET _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+----
+**Description:** Retrieves the specified allele
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus (_String_) Locus identifier
+    * allele (_String_) Allele identifier
+  * **Query String:**
+    * version (_Integer_, _Optional_) Version of the allele information. Default value is the current version
+    * project (_String_, _Optional_) Project identifier. Default value is null
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** An object with the information of the allele
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 404 Not Found
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**GET _/taxons/{taxon}/loci/{locus}/alleles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+  * **Query String:**
+    * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
+    * project (_String_, _Optional_) Project identifier. Default value is null
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content:** ?
+  * **Content Type:**
+    * text/plain
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**PUT _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+----
+**Description:** Stores the specified allele
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+    * allele (_String_) Allele identifier
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**PUT _/taxons/{taxon}/loci/{locus}/alleles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+  * **Content Type:**
+    * multipart/form-data
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**POST _/taxons/{taxon}/loci/{locus}/alleles/files_**
+----
+**Description:** ?
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+  * **Content Type:**
+    * multipart/form-data
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 200 OK
+  * **Content Type:**
+    * application/json
+  * **Example:**
+```
+?
+```
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
+**DELETE _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+----
+**Description:** Deprecates the specified allele
+
+**Request:**
+  * **URI Params:**
+    * taxon (_String_) Taxon identifier
+    * locus(_String_) Locus identifier
+    * allele (_String_) Allele identifier
+  * **Example:**
+```
+?
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 401 Unauthorized
+
+**Role:** _User_
