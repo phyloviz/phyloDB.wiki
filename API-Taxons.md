@@ -17,6 +17,10 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
   * **Content:** A list of objects with the resumed information of the taxons
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 [{"id": "bbacilliformis", "version": 1}, {"id": "spneumoniae", "version": 2}, ...]
@@ -49,6 +53,10 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
   * **Content:** An object with the information of the taxon
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 {
@@ -72,8 +80,13 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provider=google'
