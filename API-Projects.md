@@ -17,6 +17,10 @@ curl --location --request GET 'http://localhost:8080/projects?provider=google'
   * **Content:** A list of objects with the resumed information of the projects
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 [{"id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", "version": 1}, {"id": "62c8bab8-f4d4-4248-a646-d2b1dd50af8b", "version": 2}, ...]
@@ -49,6 +53,10 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Content:** An object with the information of the project
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 {
@@ -76,6 +84,10 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Content Type:**
     * application/json
   * **Content:** An object with the project information
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 curl --location --request POST 'http://localhost:8080/projects?provider=google'
@@ -94,6 +106,10 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
   * **Content:** An object with an id to identify the created project
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 {
@@ -114,8 +130,13 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
 **Request:**
   * **URI Params:**
     * project (_String_) Project identifier
+  * **Content:** ?
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+?
+```
   * **Example:** 
 ```
 curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b-a8a7-5800a633668a?provider=google'
