@@ -1,4 +1,4 @@
-**GET _/taxons/{taxon}/loci/{locus}/alleles_**
+**GET /taxons/{taxon}/loci/{locus}/alleles**
 ----
 **Description:** ?
 
@@ -34,7 +34,7 @@
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+**GET /taxons/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Retrieves the specified allele
 
@@ -71,7 +71,7 @@
 
 **Role:** _User_
 
-**GET _/taxons/{taxon}/loci/{locus}/alleles/files_**
+**GET /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** ?
 
@@ -103,7 +103,7 @@
 
 **Role:** _User_
 
-**PUT _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+**PUT /taxons/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Stores the specified allele
 
@@ -133,7 +133,7 @@
 
 **Role:** _User_
 
-**PUT _/taxons/{taxon}/loci/{locus}/alleles/files_**
+**PUT /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** ?
 
@@ -171,7 +171,7 @@
 
 **Role:** _User_
 
-**POST _/taxons/{taxon}/loci/{locus}/alleles/files_**
+**POST /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** ?
 
@@ -209,7 +209,7 @@
 
 **Role:** _User_
 
-**DELETE _/taxons/{taxon}/loci/{locus}/alleles/{allele}_**
+**DELETE /taxons/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Deprecates the specified allele
 
