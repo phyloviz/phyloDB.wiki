@@ -57,7 +57,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
    "deprecated": false,
    "name": "Example Project",
    "visibility": "private",
-   "description": "Example project to retrieve",
+   "description": "Example project",
    "users": [{"email": "example1@gmail.com", "provider": "google"}, {"email": "example2@gmail.com", "provider": "google"}, ...]
 }
 ```
@@ -84,14 +84,14 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
 --data-raw {
    "name": "Example Project",
    "visibility": "private",
-   "description": "Example project to retrieve, but new",
+   "description": "Example project, but new",
    "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
 }
 ```
 
 **Success Response:**
   * **Status Code:** 201 Created
-  * **Content:** An id to identify the created project
+  * **Content:** An object with an id to identify the created project
   * **Content Type:**
     * application/json
   * **Example:** 
@@ -125,7 +125,7 @@ curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b
    "id": "b0145762-abb8-438b-a8a7-5800a633668a",
    "name": "Example Project",
    "visibility": "private",
-   "description": "Example project to retrieve, but changed",
+   "description": "Example project, but changed",
    "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
 }
 ```
