@@ -36,7 +36,7 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
   * **URI Params:**
     * taxon (_String_) Taxon identifier
   * **Query String:**
-    * version (_Integer_, _Optional_) Version of the taxoninformation. Default value is the current version
+    * version (_Integer_, _Optional_) Version of the taxon information. Default value is the current version
   * **Example:** 
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provider=google'
