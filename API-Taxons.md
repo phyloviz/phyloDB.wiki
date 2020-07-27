@@ -19,7 +19,13 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:** 
 ```json
@@ -55,7 +61,12 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "description": String
+}
 ```
   * **Example:** 
 ```json
@@ -80,12 +91,15 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-  * **Content:** ?
+  * **Content:** An object with the information of the taxon
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "description": String
+}
 ```
   * **Example:** 
 ```
