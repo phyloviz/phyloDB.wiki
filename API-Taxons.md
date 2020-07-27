@@ -71,7 +71,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
   * **Example:** 
 ```json
 {
-   "id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842", 
+   "id": "bbacilliformis", 
    "version": 1,
    "deprecated": false,
    "description": "Example taxon"
