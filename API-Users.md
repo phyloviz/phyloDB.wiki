@@ -19,7 +19,14 @@ curl --location --request GET 'http://localhost:8080/users?provider=google'
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "email": String
+      "provider": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:** 
 ```json
@@ -55,7 +62,13 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "email": String
+   "provider": String
+   "version": Integer
+   "deprecated": Boolean
+   "role": String
+}
 ```
   * **Example:** 
 ```json
@@ -83,12 +96,16 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
     * user (_String_) User email
   * **Query String:**
     * provider (_String_) Provider which the user registered with
-  * **Content:** ?
+  * **Content:** An object with the information of the user
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "email": String, 
+   "provider": String, 
+   "role": String
+}
 ```
   * **Example:** 
 ```
