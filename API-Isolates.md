@@ -1,6 +1,6 @@
 **GET /projects/{project}/datasets/{dataset}/isolates**
 ----
-**Description:** ?
+**Description:** Retrieves the specified page of isolates
 
 **Request:**
   * **URI Params:**
@@ -10,7 +10,9 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -20,11 +22,17 @@
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:**
 ```json
-?
+[{"id": "1", "version": 1}, {"id": "2", "version": 2}]
 ```
 
 **Error Responses:**
@@ -46,7 +54,9 @@
     * version (_Integer_, _Optional_) Version of the isolate information. Default value is the current version
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/1?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -56,11 +66,29 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "project_id": String
+   "dataset_id": String
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "description": String
+   "profile": {"id": String, "version": Integer}
+   "ancillaries": [{ "key": String, "value": String}]
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "project_id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842",
+   "dataset_id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102",
+   "id": "1",
+   "version": 1,
+   "deprecated": false,
+   "description": "Example isolate",
+   "profile": {"id": "1", "version": 1},
+   "ancillaries": [{ "key": "country", "value": "Portugal"}]
+}
 ```
 
 **Error Responses:**
@@ -71,7 +99,7 @@
 
 **GET /projects/{project}/datasets{dataset}/isolates/files**
 ----
-**Description:** ?
+**Description:** Retrieves the specified page of isolates in formatted string
 
 **Request:**
   * **URI Params:**
@@ -81,17 +109,21 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/files?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
   * **Status Code:** 200 OK
-  * **Content:** ?
+  * **Content:** A formatted string with the respective page of isolates
   * **Content Type:**
     * text/plain
   * **Example:**
 ```
-?
+id   isolate	country    continent   ST
+1    AU13161	Portugal   Europe      1
+2    LMG 1231T	Unknown                2
 ```
 
 **Error Responses:**
@@ -114,11 +146,21 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "description": String
+   "profile_id": String
+   "ancillaries": [{ "key": String, "value": String}]
+}
 ```
   * **Example:**
 ```
-?
+{
+   "id": "1",
+   "description": "Example isolate",
+   "profile": "1",
+   "ancillaries": [{ "key": "country", "value": "Portugal"}]
+}
 ```
 
 **Success Response:**
@@ -132,7 +174,7 @@
 
 **PUT /projects/{project}/datasets{dataset}/isolates/files**
 ----
-**Description:** ?
+**Description:** Stores the isolates of the file
 
 **Request:**
   * **URI Params:**
@@ -141,12 +183,15 @@
   * **Query String:**
     * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
     * file (_File_) File that contains the isolates
-  * **Content:** ?
+  * **Content:** A file with isolates
   * **Content Type:**
     * multipart/form-data
   * **Example:**
 ```
-?
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/files?provider=google'
+--header 'Content-Type: multipart/form-data'
+--header 'Authorization: Bearer {Access Token}
+--form 'file=@/filelocation/filename.txt'
 ```
 
 **Success Response:**
@@ -155,11 +200,17 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "invalid_lines": Integer[]
+   "invalid_entities": String[]
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "invalid_lines": [1, 2],
+   "invalid_entities": ["3"]
+}
 ```
 
 **Error Responses:**
@@ -170,7 +221,7 @@
 
 **POST /projects/{project}/datasets{dataset}/isolates/files**
 ----
-**Description:** ?
+**Description:** Stores the non-existing profiles of the file
 
 **Request:**
   * **URI Params:**
@@ -179,25 +230,27 @@
   * **Query String:**
     * id (_Integer_, _Optional_) Column of the file that contains the isolates identifier. Default value is 0
     * file (_File_) File that contains the isolates
-  * **Content:** ?
+  * **Content:** A file with isolates
   * **Content Type:**
     * multipart/form-data
-  * **Schema:** 
-```
-?
-```
-  * **Example:**
-```
-?
-```
 
 **Success Response:**
   * **Status Code:** 200 OK
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+{
+   "invalid_lines": Integer[]
+   "invalid_entities": String[]
+}
+```
   * **Example:**
-```json
-?
+```
+{
+   "invalid_lines": [1, 2],
+   "invalid_entities": ["3"]
+}
 ```
 
 **Error Responses:**
@@ -217,7 +270,8 @@
     * isolate (_String_) Isolate identifier
   * **Example:**
 ```
-?
+curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/1?provider=google'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
