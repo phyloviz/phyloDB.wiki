@@ -104,7 +104,7 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
 {
    "email": String, 
    "provider": String, 
-   "role": String
+   "role": String - "admin" or "user"
 }
 ```
   * **Example:** 
