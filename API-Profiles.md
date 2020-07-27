@@ -188,7 +188,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
     * multipart/form-data
   * **Example:**
 ```
-curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/1?provider=google'
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
 --header 'Authorization: Bearer {Access Token}
 --form 'file=@/filelocation/filename.txt'
@@ -236,7 +236,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
     * multipart/form-data
   * **Example:**
 ```
-curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/1?provider=google'
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
 --header 'Authorization: Bearer {Access Token}
 --form 'file=@/filelocation/filename.txt'
