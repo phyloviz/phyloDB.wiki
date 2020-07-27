@@ -9,7 +9,9 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:** 
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -19,11 +21,17 @@
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:** 
 ```json
-?
+[{"id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102", "version": 1}, {"id": "12c1da88-e997-49d8-be2e-9820245f6ce1", "version": 2}]
 ```
 
 **Error Responses:**
@@ -44,7 +52,9 @@
     * version (_Integer_, _Optional_) Version of the dataset information. Default value is the current version
   * **Example:** 
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -54,11 +64,25 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "project_id": String
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "description": String
+   "schema": {"taxon_id": String, "id": String, "version": Integer, "deprecated": Boolean}
+}
 ```
   * **Example:** 
 ```json
-?
+{
+   "project_id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842",
+   "id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102",
+   "version": 1,
+   "deprecated": false,
+   "description": "Example dataset",
+   "schema": {"taxon_id": "bbacilliformis", "id": "mlst7", "version": 1, "deprecated": false}
+}
 ```
 
 **Error Responses:**
@@ -80,11 +104,24 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "taxon_id": String
+   "schema_id": String
+   "description": String
+}
 ```
   * **Example:** 
 ```
-?
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token}
+--data-raw '{
+	"id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102",
+	"taxon_id": "bbacilliformis",
+	"schema_id": "mlst7",
+	"description": "Example dataset"
+}'
 ```
 
 **Success Response:**
@@ -108,11 +145,22 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "taxon_id": String
+   "schema_id": String
+   "description": String
+}
 ```
   * **Example:** 
 ```
-?
+curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token}
+--data-raw '{
+	"taxon_id": "bbacilliformis",
+	"schema_id": "mlst7",
+	"description": "Example dataset"
+}'
 ```
 
 **Success Response:**
@@ -143,7 +191,8 @@
     * dataset (_String_) Dataset identifier
   * **Example:** 
 ```
-?
+curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102?provider=google'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
