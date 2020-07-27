@@ -21,7 +21,13 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:**
 ```json
@@ -58,7 +64,12 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "description": String
+}
 ```
   * **Example:**
 ```json
@@ -84,12 +95,15 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **URI Params:**
     * taxon (_String_) Taxon identifier
     * locus (_String_) Locus identifier
-  * **Content:** ?
+  * **Content:** An object with the information of the locus
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "description": String
+}
 ```
   * **Example:**
 ```
