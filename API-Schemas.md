@@ -71,7 +71,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
    "deprecated": Boolean
    "type": String
    "description": String
-   "loci": [{"taxon_id": String, "id": String,  "version": Integer, "deprecated": Boolean}]
+   "loci": [{"id": String,  "version": Integer}]
 }
 ```
   * **Example:** 
@@ -83,7 +83,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
    "deprecated": false,
    "type": "mlst",
    "description": "Example schema",
-   "loci": [{"taxon_id": "bbacilliformis", "id": "ftsZ",  "version": 1, "deprecated": false}]
+   "loci": [{"id": "ftsZ",  "version": 1}]
 }
 ```
 
