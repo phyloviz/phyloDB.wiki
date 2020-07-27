@@ -170,7 +170,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **PUT /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
-**Description:** Stores the alleles in the file
+**Description:** Stores the alleles of the file
 
 **Request:**
   * **URI Params:**
@@ -217,7 +217,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **POST /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
-**Description:** Stores the non-existing alleles in the file
+**Description:** Stores the non-existing alleles of the file
 
 **Request:**
   * **URI Params:**
