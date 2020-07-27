@@ -75,6 +75,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Example:**
 ```json
 {
+   "taxon_id": "bbacilliformis",
    "id": "ftsZ", 
    "version": 1,
    "deprecated": false,
