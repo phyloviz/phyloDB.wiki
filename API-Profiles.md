@@ -174,7 +174,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **PUT /projects/{project}/datasets{dataset}/profiles/files**
 ----
-**Description:** Stores the profiles in the file
+**Description:** Stores the profiles of the file
 
 **Request:**
   * **URI Params:**
@@ -222,7 +222,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **POST /projects/{project}/datasets{dataset}/profiles/files**
 ----
-**Description:** Stores the non-existing profiles in the file
+**Description:** Stores the non-existing profiles of the file
 
 **Request:**
   * **URI Params:**
