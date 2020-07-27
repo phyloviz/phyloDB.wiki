@@ -9,7 +9,9 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:** 
 ```
-?
+curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -19,11 +21,17 @@
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:** 
 ```json
-?
+[{"id": "mlst7", "version": 1}, {"id": "mlst14", "version": 2}]
 ```
 
 **Error Responses:**
@@ -39,12 +47,14 @@
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * schema(_String_) Schema identifier
+    * schema (_String_) Schema identifier
   * **Query String:**
     * version (_Integer_, _Optional_) Version of the schema information. Default value is the current version
   * **Example:** 
 ```
-?
+curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -54,11 +64,27 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "taxon_id": String
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "type": String
+   "description": String
+   "loci": [{"taxon_id": String, "id": String,  "version": Integer, "deprecated": Boolean}]
+}
 ```
   * **Example:** 
 ```json
-?
+{
+   "taxon_id": "bbacilliformis",
+   "id": "mlst7",
+   "version": 1,
+   "deprecated": false,
+   "type": "mlst",
+   "description": "Example schema",
+   "loci": [{"taxon_id": "bbacilliformis", "id": "ftsZ",  "version": 1, "deprecated": false}]
+}
 ```
 
 **Error Responses:**
@@ -74,17 +100,32 @@
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * schema(_String_) Schema identifier
-  * **Content:** ?
+    * schema (_String_) Schema identifier
+  * **Content:** An object with the information of the schema
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "taxon_id": String
+   "id": String
+   "type": String - "mlst", "mlva" or "snp"
+   "description": String
+   "loci": String[]
+}
 ```
   * **Example:** 
 ```
-?
+curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token}
+--data-raw '{
+	"taxon_id": "bbacilliformis",
+	"id": "mlst7",
+	"type": "mlst",
+	"description": "demo 7 loci schema",
+	"loci": ["glpF", "ilvD", "pta", "purH", "pycA", "rpoD", "tpiA"]
+}'
 ```
 
 **Success Response:**
@@ -103,10 +144,11 @@
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * schema(_String_) Schema identifier
+    * schema (_String_) Schema identifier
   * **Example:** 
 ```
-?
+curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
