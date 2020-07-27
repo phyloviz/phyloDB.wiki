@@ -204,7 +204,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Example:**
 ```json
 {
-   "invalid_lines": [1, 2]
+   "invalid_lines": [1, 2],
    "invalid_entities": ["3"]
 }
 ```
@@ -251,7 +251,7 @@ curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci
   * **Example:**
 ```json
 {
-   "invalid_lines": [1, 2]
+   "invalid_lines": [1, 2],
    "invalid_entities": ["3"]
 }
 ```
