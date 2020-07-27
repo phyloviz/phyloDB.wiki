@@ -115,7 +115,7 @@ curl --location --request PUT 'http://localhost:8080/users/example1@gmail.com?pr
 --data-raw '{
    "email": "example1@gmail.com", 
    "provider": "google", 
-   "role": user
+   "role": "admin"
 }'
 ```
 
