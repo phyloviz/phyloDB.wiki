@@ -65,6 +65,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Schema:** 
 ```
 {
+   "taxon_id": String
    "id": String
    "version": Integer
    "deprecated": Boolean
