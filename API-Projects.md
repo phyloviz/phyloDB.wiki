@@ -19,7 +19,13 @@ curl --location --request GET 'http://localhost:8080/projects?provider=google'
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "email": String
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:** 
 ```json
@@ -55,7 +61,15 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "version": Integer
+   "deprecated": Boolean
+   "name": String
+   "visibility": String - "public" or "private"
+   "description": String
+   "users": [{"email": String, "provider": String}, ...]
+}
 ```
   * **Example:** 
 ```json
@@ -86,7 +100,12 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Content:** An object with the project information
   * **Schema:** 
 ```
-?
+{
+   "name": String
+   "visibility": String - "public" or "private"
+   "description": String
+   "users": [{"email": String, "provider": String}, ...]
+}
 ```
   * **Example:** 
 ```
@@ -108,7 +127,9 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+}
 ```
   * **Example:** 
 ```json
@@ -130,12 +151,16 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
 **Request:**
   * **URI Params:**
     * project (_String_) Project identifier
-  * **Content:** ?
+  * **Content:** An object with the project information
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+   "id": String
+   "name": String
+   "visibility": String - "public" or "private"
+   "description": String
+   "users": [{"email": String, "provider": String}, ...]
 ```
   * **Example:** 
 ```
