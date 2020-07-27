@@ -5,7 +5,7 @@
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Query String:**
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
     * project (_String_, _Optional_) Project identifier. Default value is null
@@ -99,28 +99,31 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **GET /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
-**Description:** ?
+**Description:** Retrieves the specified page of alleles in a FASTA formatted string
 
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Query String:**
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/files?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
   * **Status Code:** 200 OK
-  * **Content:** ?
+  * **Content:** A string with the respective page of alleles formatted in FASTA
   * **Content Type:**
     * text/plain
   * **Example:**
 ```
-?
+>ftsZ_1 TCGAGGAACCGCTCGAGAGGTGATCCTGTCG
+>ftsZ_2 TCGAGGAACCGCTCGAGAGGTGATCCTGTCG
 ```
 
 **Error Responses:**
@@ -136,18 +139,24 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
     * allele (_String_) Allele identifier
-  * **Content:** ?
+  * **Content:** An object with the information of the allele
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "id": String
+   "sequence": String
+}
 ```
   * **Example:**
 ```
-?
+{
+   "id": "1",
+   "sequence": "TCGAGGAACCGCTCGAG"
+}
 ```
 
 **Success Response:**
@@ -161,34 +170,43 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **PUT /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
-**Description:** ?
+**Description:** Stores the alleles in the file
 
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Query String:**
     * file (_File_) File that contains the alleles
-  * **Content:** ?
+  * **Content:** A file with alleles formatted in FASTA
   * **Content Type:**
     * multipart/form-data
   * **Example:**
 ```
-?
+curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
+--header 'Content-Type: multipart/form-data'
+--header 'Authorization: Bearer {Access Token}
+--form 'file=@/filelocation/filename.txt'
 ```
 
 **Success Response:**
   * **Status Code:** 200 OK
-  * **Content:** ?
+  * **Content:** An object with the invalid lines and invalid alleles
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "invalid_lines": Integer[]
+   "invalid_entities": String[]
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "invalid_lines": [1, 2]
+   "invalid_entities": ["3"]
+}
 ```
 
 **Error Responses:**
@@ -199,34 +217,43 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **POST /taxons/{taxon}/loci/{locus}/alleles/files**
 ----
-**Description:** ?
+**Description:** Stores the non-existing alleles in the file
 
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
   * **Query String:**
     * file (_File_) File that contains the alleles
-  * **Content:** ?
+  * **Content:** A file with alleles formatted in FASTA
   * **Content Type:**
     * multipart/form-data
   * **Example:**
 ```
-?
+curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
+--header 'Content-Type: multipart/form-data'
+--header 'Authorization: Bearer {Access Token}
+--form 'file=@/filelocation/filename.txt'
 ```
 
 **Success Response:**
   * **Status Code:** 200 OK
-  * **Content:** ?
+  * **Content:** An object with the invalid lines and invalid alleles
   * **Content Type:**
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "invalid_lines": Integer[]
+   "invalid_entities": String[]
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "invalid_lines": [1, 2]
+   "invalid_entities": ["3"]
+}
 ```
 
 **Error Responses:**
@@ -242,11 +269,12 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 **Request:**
   * **URI Params:**
     * taxon (_String_) Taxon identifier
-    * locus(_String_) Locus identifier
+    * locus (_String_) Locus identifier
     * allele (_String_) Allele identifier
   * **Example:**
 ```
-?
+curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
