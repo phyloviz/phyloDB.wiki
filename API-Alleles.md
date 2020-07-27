@@ -1,6 +1,6 @@
 **GET /taxons/{taxon}/loci/{locus}/alleles**
 ----
-**Description:** ?
+**Description:** Retrieves the specified page of alleles
 
 **Request:**
   * **URI Params:**
@@ -11,7 +11,9 @@
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -21,11 +23,18 @@
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "project_id": String (Optional)
+      "version": Integer
+   },
+   ...
+]
 ```
   * **Example:**
 ```json
-?
+[{"id": "1", "version": 1}, {"id": "2", "version": 2}]
 ```
 
 **Error Responses:**
@@ -48,7 +57,9 @@
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -58,11 +69,26 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "taxon_id": String
+   "locus_id": String
+   "id": String
+   "project_id": String (Optional)
+   "version": Integer
+   "deprecated": Boolean
+   "sequence": String
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "taxon_id": "bbacilliformis",
+   "locus_id": "ftsZ",
+   "id": "1",
+   "version": 1,
+   "deprecated": false,
+   "sequence": "TCGAGGAACCGCTCGAG"
+}
 ```
 
 **Error Responses:**
