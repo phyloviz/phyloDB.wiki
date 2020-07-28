@@ -93,7 +93,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **PUT /projects/{project}/datasets/{dataset}**
 ----
-**Description:** Updates the specified dataset
+**Description:** Updates the specified dataset. The dataset is updated only if the associated schema exists, and the schema must be the same that it had, in case of already having profiles. If the dataset doesn't have any profiles, then the schema can be different.
 
 **Request:**
   * **URI Params:**
@@ -135,7 +135,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **POST /projects/{project}/datasets**
 ----
-**Description:** Creates the specified project
+**Description:** Creates the specified dataset. The dataset is created only if the associated schema exists.
 
 **Request:**
   * **URI Params:**
