@@ -1,1 +1,15 @@
-todo
+An identity provider is a system that vouches for the identity of a user. The identity provider role is to authenticate a user and provide an authentication token to the service provider.  The OAuth 2.0 APIs from Google, which conform to the OpenID Connect specification, is used to authenticate the users. Hence, the authorization server of the framework will rely on Google Identity Provider, which shall authenticate the client applications by any of the existing flows. Once the authentication process is completed, an identity token should be granted to the client application. It must then be sent within the request to the application server, so it can authenticate the request.
+
+In summary the phyloDB system relies on Google to perform authentication, therefore the user performing the request must previously authenticate with Google, and concede at least the 'https://www.googleapis.com/auth/userinfo.email' scope permission. This authentication is not detailed here, however a guide to achieve this can be found [here](https://developers.google.com/identity/protocols/oauth2/openid-connect).
+
+Once a user is authenticated with google, it can now use the access token returned by the Google authentication to authenticate in phyloDB. The authentication in phyloDB follows the Bearer Token schema, which is detailed in [RFC 6750](https://tools.ietf.org/html/rfc6750). The  Bearer Token authentication schema specifies that the requests must include the authorization header following by a space and then by the access token. Once the access token is received by the phyloDB application, it will instropect the token and validate it. A diagram of this process is shown below.
+
+<br>
+<br>
+<p align="center">
+  <img width="50%" height="50%" src="https://github.com/Brunovski/phyloDB/blob/master/wiki/authenticationworkflow.png">
+</p>
+<br>
+<br>
+
+There are three main components, namely the client application, the application server, and the authorization server. It is assumed, that the client application (user) already obtained the access token, thus step 1 starts by sending a request to the application server (phyloDB) to perform a given operation. Once the application server receives it, the step 2 begins by sending a request to the authorization server (Google) to validate the token. Afterwards, in step 3 the authorization server validates the token, and sends a response to the application server. Finally, in step 4, the application proceeds with the operation, and sends a response to the client.
