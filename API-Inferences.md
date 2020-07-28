@@ -80,11 +80,11 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```json
 {
    "project_id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842",
-   "dataset_id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102"
-   "id": "4af95b39-7ca8-40f8-87f8-617dd961fb73".
+   "dataset_id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102",
+   "id": "4af95b39-7ca8-40f8-87f8-617dd961fb73",
    "version": 1,
-   "deprecated": false
-   "algorithm": "goeburst"
+   "deprecated": false,
+   "algorithm": "goeburst",
    "tree": "(1:1,2:2)3;"
 }
 ```
