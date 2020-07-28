@@ -90,6 +90,47 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **Role:** _User_
 
+**PUT /projects/{project}**
+----
+**Description:** Updates the specified project
+
+**Request:**
+  * **URI Params:**
+    * project (_String_) Project identifier
+  * **Content:** An object with the project information
+  * **Content Type:**
+    * application/json
+  * **Schema:** 
+```
+   "id": String
+   "name": String
+   "visibility": String - "public" or "private"
+   "description": String
+   "users": [{"email": String, "provider": String}, ...]
+```
+  * **Example:** 
+```
+curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b-a8a7-5800a633668a?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token} 
+--data-raw {
+   "id": "b0145762-abb8-438b-a8a7-5800a633668a",
+   "name": "Example Project",
+   "visibility": "private",
+   "description": "Example project, but changed",
+   "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
+}
+```
+
+**Success Response:**
+  * **Status Code:** 204 No Content
+
+**Error Responses:**
+  * 400 Bad Request
+  * 401 Unauthorized
+
+**Role:** _User_
+
 **POST /projects**
 ----
 **Description:** Creates the specified project
@@ -137,47 +178,6 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
    "id": "b0145762-abb8-438b-a8a7-5800a633668a"
 }
 ```
-
-**Error Responses:**
-  * 400 Bad Request
-  * 401 Unauthorized
-
-**Role:** _User_
-
-**PUT /projects/{project}**
-----
-**Description:** Updates the specified project
-
-**Request:**
-  * **URI Params:**
-    * project (_String_) Project identifier
-  * **Content:** An object with the project information
-  * **Content Type:**
-    * application/json
-  * **Schema:** 
-```
-   "id": String
-   "name": String
-   "visibility": String - "public" or "private"
-   "description": String
-   "users": [{"email": String, "provider": String}, ...]
-```
-  * **Example:** 
-```
-curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b-a8a7-5800a633668a?provider=google'
---header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
---data-raw {
-   "id": "b0145762-abb8-438b-a8a7-5800a633668a",
-   "name": "Example Project",
-   "visibility": "private",
-   "description": "Example project, but changed",
-   "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
-}
-```
-
-**Success Response:**
-  * **Status Code:** 204 No Content
 
 **Error Responses:**
   * 400 Bad Request
