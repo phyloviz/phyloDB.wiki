@@ -95,7 +95,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 
 **PUT /taxons/{taxon}/schemas/{schema}**
 ----
-**Description:** Stores the specified taxon
+**Description:** Stores the specified schema. It stores the schema only if all the composing loci exists and doesn't exist already a different schema with the same loci.
 
 **Request:**
   * **URI Params:**
