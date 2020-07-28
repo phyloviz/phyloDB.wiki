@@ -44,7 +44,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **POST /projects/{project}/jobs**
 ----
-**Description:** Creates the specified job
+**Description:** Creates the specified job. It creates the job only if exists more than one profile, in case of being an inference job, or in the inference exists, in case of being a visualization job.
 
 **Request:**
   * **URI Params:**
