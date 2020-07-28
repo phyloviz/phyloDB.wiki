@@ -1,6 +1,6 @@
 **GET /projects/{project}/datasets/{dataset}/inferences**
 ----
-**Description:** ?
+**Description:** Retrieves the specified page of inferences
 
 **Request:**
   * **URI Params:**
