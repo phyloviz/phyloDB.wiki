@@ -95,7 +95,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **POST /projects/{project}/datasets{dataset}/inferences**
 ----
-**Description:** Creates the specified inference
+**Description:** Creates the specified inference. It creates the inference only if the format is supported, there is at least one edge composing the tree, and all the vertices composing the tree represent existing profiles.
 
 **Request:**
   * **URI Params:**
