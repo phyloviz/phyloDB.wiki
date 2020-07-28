@@ -92,7 +92,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **PUT /projects/{project}**
 ----
-**Description:** Updates the specified project
+**Description:** Stores the specified project. The project is only stored if all users exists
 
 **Request:**
   * **URI Params:**
@@ -133,7 +133,7 @@ curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b
 
 **POST /projects**
 ----
-**Description:** Creates the specified project
+**Description:** Creates the specified project. The project is only created if all users exists
 
 **Request:**
   * **Content Type:**
