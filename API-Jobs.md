@@ -49,7 +49,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 **Request:**
   * **URI Params:**
     * project (_String_) Project identifier
-  * **Content:** An object containing the job information. If the job is an inference, that is the "analysis" property has the value "inference", then the "parameters" property must contain the dataset identifier, and the number of lvs. However, that is the "analysis" property has the value "visualization", if the job is a visualization then the "parameters" property must contain the dataset identifier and the inference identifier.
+  * **Content:** An object containing the job information. If the job is an inference, that is the "analysis" property has the value "inference", then the "parameters" property must contain the dataset identifier, and the number of lvs. However, if the job is a visualization, that is the "analysis" property has the value "visualization", then the "parameters" property must contain the dataset identifier and the inference identifier.
   * **Content Type:**
     * application/json
   * **Schema:** 
