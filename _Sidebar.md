@@ -6,7 +6,7 @@
 
 **Deployment**
 * [Database](https://github.com/Brunovski/phyloDB/wiki/Database)
-* [Application]()
+* [Application](https://github.com/Brunovski/phyloDB/wiki/Application)
 
 **Authentication**
 * [Authentication](https://github.com/Brunovski/phyloDB/wiki/Authentication)
