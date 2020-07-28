@@ -134,7 +134,7 @@ id   isolate	country    continent   ST
 
 **PUT /projects/{project}/datasets{dataset}/isolates/{isolate}**
 ----
-**Description:** Stores the specified isolate
+**Description:** Stores the specified isolate. It stores the isolate only if in case of the profile is not null then it must already exist.
 
 **Request:**
   * **URI Params:**
@@ -149,7 +149,7 @@ id   isolate	country    continent   ST
 {
    "id": String
    "description": String
-   "profile_id": String
+   "profile_id": String (Optional)
    "ancillaries": [{ "key": String, "value": String}]
 }
 ```
