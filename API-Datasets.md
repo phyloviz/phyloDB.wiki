@@ -168,6 +168,12 @@ curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42c
   * **Content:** An object with an id to identify the created dataset
   * **Content Type:**
     * application/json
+  * **Schema:** 
+```
+{
+   "id": String
+}
+```
   * **Example:** 
 ```json
 {
