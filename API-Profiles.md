@@ -131,7 +131,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 
 **PUT /projects/{project}/datasets{dataset}/profiles/{profile}**
 ----
-**Description:** Stores the specified profile
+**Description:** Stores the specified profile. It stores the profile only if all the non-missing alleles exist, and at least one allele is not missing.
 
 **Request:**
   * **URI Params:**
