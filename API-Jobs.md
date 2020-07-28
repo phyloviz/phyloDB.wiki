@@ -1,7 +1,7 @@
 **GET /projects/{project}/jobs**
 ----
 
-**Description:** ?
+**Description:** Retrieves the specified page of jobs
 
 **Request:**
   * **URI Params:**
@@ -10,7 +10,9 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:**
 ```
-?
+curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs?provider=google'
+--header 'Content: application/json'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
@@ -20,11 +22,18 @@
     * application/json
   * **Schema:** 
 ```
-?
+[
+   {
+      "id": String
+      "completed": boolean
+      "cancelled": boolean
+   },
+   ...
+]
 ```
   * **Example:**
 ```json
-?
+[{"id": "c965f4ae-f31c-48ad-8fcf-266c8d0281aa", "completed": false, "cancelled": false}, {"id": "12c1da88-e997-49d8-be2e-9820245f6ce1", "completed": true, "cancelled": false}]
 ```
 
 **Error Responses:**
@@ -45,11 +54,20 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "analysis": String - "inference" or "visualization"
+   "algorithm": String
+   "parameters" Object[]
+}
 ```
+If the job is an inference then the "parameters" property must contain the dataset identifier, and the number of lvs. However, if the job is a visualization then the "parameters" property must contain the dataset identifier and the inference identifier.
   * **Example:**
 ```
-?
+{
+   "analysis": "inference",
+   "algorithm": "goeburst",
+   "parameters" ["eb6e9c65-8230-4b75-9ecf-d7d453b67102", 3]
+}
 ```
 
 **Success Response:**
@@ -59,11 +77,17 @@
     * application/json
   * **Schema:** 
 ```
-?
+{
+   "job_id": String
+   "analysis_id": String
+}
 ```
   * **Example:**
 ```json
-?
+{
+   "job_id": "6c5ceae3-a745-4601-bc83-99a6a11194bd",
+   "analysis_id": "4af95b39-7ca8-40f8-87f8-617dd961fb73"
+}
 ```
 
 **Error Responses:**
@@ -82,7 +106,8 @@
     * job (_String_) Job identifier
   * **Example:**
 ```
-?
+curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs/6c5ceae3-a745-4601-bc83-99a6a11194bdprovider=google'
+--header 'Authorization: Bearer {Access Token}
 ```
 
 **Success Response:**
