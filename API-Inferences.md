@@ -25,14 +25,13 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 [
    {
       "id": String
-      "version": Integer
    },
    ...
 ]
 ```
   * **Example:**
 ```json
-[{"id": "4af95b39-7ca8-40f8-87f8-617dd961fb73", "version": 1}, {"id": "12c1da88-e997-49d8-be2e-9820245f6ce1", "version": 2}]
+[{"id": "4af95b39-7ca8-40f8-87f8-617dd961fb73"}, {"id": "12c1da88-e997-49d8-be2e-9820245f6ce1"}]
 ```
 
 **Error Responses:**
@@ -70,7 +69,6 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
    "project_id": String
    "dataset_id": String
    "id": String
-   "version": Integer
    "deprecated": Boolean
    "algorithm": String
    "tree": String
@@ -82,7 +80,6 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
    "project_id": "8fdaea41-23ca-42cc-a3aa-063bb42bb842",
    "dataset_id": "eb6e9c65-8230-4b75-9ecf-d7d453b67102",
    "id": "4af95b39-7ca8-40f8-87f8-617dd961fb73",
-   "version": 1,
    "deprecated": false,
    "algorithm": "goeburst",
    "tree": "(1:1,2:2)3;"
