@@ -9,7 +9,7 @@
 * [Application]()
 
 **Authentication**
-* [Authentication]()
+* [Authentication](https://github.com/Brunovski/phyloDB/wiki/Authentication)
 
 **API**
 * [Users](https://github.com/Brunovski/phyloDB/wiki/API-Users)
