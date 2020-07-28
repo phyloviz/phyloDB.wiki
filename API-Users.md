@@ -89,7 +89,7 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
 
 **PUT /users/{user}**
 ----
-**Description:** Updates the specified user. The user is only updated if it already exists.
+**Description:** Updates the specified user. The user is updated only if it already exists.
 
 **Request:**
   * **URI Params:**
