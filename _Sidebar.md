@@ -2,7 +2,6 @@
 * [Data Model](https://github.com/Brunovski/PhyloDB/wiki/Labeled-Property-Graph-Model)
 * [Decomposition]()
 * [Client-Server]()
-* [Deployment]()
 
 **Deployment**
 * [Deployment](https://github.com/Brunovski/phyloDB/wiki/Deployment)
