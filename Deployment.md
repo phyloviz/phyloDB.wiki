@@ -52,6 +52,6 @@ To use Docker to deploy our solution, the following steps must be performed:
 
 6. **Initiate database**
 
-   After the database is started we need to initiate it with an admin user and with the schema. These scripts are in the solution folder in a folder named 'scripts'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
+   After the database is started we need to initiate it with an admin user and with the schema. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
 
 After these steps, we can use the solution.
