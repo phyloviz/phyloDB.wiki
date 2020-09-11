@@ -1,7 +1,15 @@
-**Architecture**
+**Phylodb Architecture**
 * [Data Model](https://github.com/Brunovski/PhyloDB/wiki/Labeled-Property-Graph-Model)
 * [Decomposition]()
-* [Client-Server]()
+* [Uses]()
+* [Layered]()
+* [Generalization]()
+
+**Algorithms Architecture**
+* [Decomposition]()
+* [Uses]()
+* [Layered]()
+* [Generalization]()
 
 **Deployment**
 * [Deployment](https://github.com/Brunovski/phyloDB/wiki/Deployment)
