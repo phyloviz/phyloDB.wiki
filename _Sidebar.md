@@ -1,16 +1,16 @@
 **Architecture**
 * PhyloDB
    * [Data Model](https://github.com/Brunovski/PhyloDB/wiki/Labeled-Property-Graph-Model)
-   * [Decomposition]()
-   * [Uses]()
-   * [Layered]()
-   * [Generalization]()
+   * [Decomposition](https://github.com/Brunovski/PhyloDB/wiki/Decomposition-(phylodb))
+   * [Uses](https://github.com/Brunovski/PhyloDB/wiki/Uses-(phylodb))
+   * [Layered](https://github.com/Brunovski/PhyloDB/wiki/Layered-(phylodb))
+   * [Generalization](https://github.com/Brunovski/PhyloDB/wiki/Generalization-(phylodb))
 * Algorithms
-   * [Decomposition]()
-   * [Uses]()
-   * [Layered]()
-   * [Generalization]()
-* [Client-Server]()
+   * [Decomposition](https://github.com/Brunovski/PhyloDB/wiki/Decomposition-(algorithms))
+   * [Uses](https://github.com/Brunovski/PhyloDB/wiki/Uses-(algorithms))
+   * [Layered](https://github.com/Brunovski/PhyloDB/wiki/Layered-(algorithms))
+   * [Generalization](https://github.com/Brunovski/PhyloDB/wiki/Generalization-(algorithms))
+* [Client-Server](https://github.com/Brunovski/PhyloDB/wiki/Client-Server)
 
 **Deployment**
 * [Deployment](https://github.com/Brunovski/phyloDB/wiki/Deployment)
