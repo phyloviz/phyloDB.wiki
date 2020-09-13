@@ -1,1 +1,1 @@
-todo
+<p align="center"><img src="https://github.com/Brunovski/phyloDB/blob/master/wiki/images/client-server.png"/></p>
