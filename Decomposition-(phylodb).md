@@ -1,3 +1,6 @@
+## Decomposition Keys
+<p align="center"><img src="https://github.com/Brunovski/phyloDB/blob/master/wiki/images/phylodb-decomposition-keys.png"/></p>
+
 ## Overall Decomposition
 ![](https://github.com/Brunovski/phyloDB/blob/master/wiki/images/phylodb-decomposition.png)
 
