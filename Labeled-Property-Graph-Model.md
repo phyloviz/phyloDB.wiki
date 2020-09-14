@@ -98,21 +98,30 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 
 ## Profile
 * Properties: 
-  * id (_Unique_, _Mandatory_, _UUID_) - Allelic profile identifier.
-  * aka (_String_) - Allelic profile name.
+  * id (_Unique_, _Mandatory_, _String_) - Allelic profile identifier.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
-  * HAS (To: Allele) - Expresses which alleles define this profile.
   * HAS (To: Coordinate) - Expresses which coordinate this profile has for a given visualization graph.
   * DISTANCES (To: Profile) - Expresses the distance, inferred by an analysis, to another profile within a graph.
     * Properties: 
-      * project_id (_Mandatory_, _UUID_) - Project which this analysis was conducted (only mandatory if the analysis was made in a public dataset).
-      * analysis (_Mandatory_, _String_) - Analysis identifier.
+      * id(_Mandatory_, _String_) - Inference identifier
+      * algorithm (_Mandatory_, _String_) - Algorithms used name.
       * weight (_Mandatory_, _Integer_) - Weight value.
-      * consistent (_Mandatory_, _Boolean_) - State of the analysis (only mandatory if the analysis was made in a public dataset).
+      * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
+      * fromVersion (_Mandatory_, _Integer_) - Version of from profile.
+      * toVersion (_Mandatory_, _Integer_) - Version of to profile.
 * Restrictions:
   * A profile can only have relationships with the alleles that belongs to the loci which composes the dataset that this profile belongs.
   * A profile can only have relationships with the alleles that are public or belong to the same project.
-  * The consistent property must be updated when an admin tempers with the data related to the public dataset.
+
+## ProfileDetails
+* Properties: 
+  * aka (_String_) - Allelic profile name.
+* Relations:
+  * HAS (To: Allele) - Expresses which alleles define this profile.
+    * Properties: 
+      * version (_Mandatory_, _Integer_) - Expresses the version of the allele that composes this profile.
+
 ## Isolate
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Isolate identifier.
