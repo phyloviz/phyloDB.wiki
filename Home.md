@@ -1,7 +1,9 @@
-Welcome to the PhyloDB wiki!
+## Welcome to the phyloDB wiki!
 
-todo
+This wiki provides:
+* Several architectural views
+* Deployment instructions
+* Authentication explanation
+* API documentation
 
-## Index
-  * [[API|API (Operations)]]
-  * [[Graph Model| Labeled Property Graph Model]]
+These topics can be accessed through the sidebar.
