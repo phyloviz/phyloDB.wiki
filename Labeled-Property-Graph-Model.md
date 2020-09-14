@@ -59,6 +59,7 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 ## Schema
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Schema identifier.
+  * type (_Unique_, _Mandatory_, _String_) - Schema type.
   * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
   * CONTAINS_DETAILS (To: SchemaDetails) - Expresses which are the properties, by version, of this schema.
@@ -68,6 +69,7 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
       * version (_Mandatory_, _Integer_) - Number of the version of this detail.
 * Restrictions:
   * A schema must contain only loci of the same taxonomic unit.
+  * Type must be 'mlst', 'mlva' or 'snp'.
 
 ## SchemaDetails
 * Properties: 
@@ -83,6 +85,11 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
   * id (_Unique_, _Mandatory_, _String_) - Dataset identifier.
   * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
+  * CONTAINS_DETAILS (To: DatasetDetails) - Expresses which are the properties, by version, of this dataset.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
   * CONTAINS (To: Profile) - Expresses which allelic profiles exist in this dataset.
   * CONTAINS (To: Isolate) - Expresses which isolates exist in this dataset.
 * Restrictions:
@@ -101,7 +108,18 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
   * id (_Unique_, _Mandatory_, _String_) - Allelic profile identifier.
   * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
+  * CONTAINS_DETAILS (To: ProfileDetails) - Expresses which are the properties, by version, of this profile.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
   * HAS (To: Coordinate) - Expresses which coordinate this profile has for a given visualization graph.
+    * Properties: 
+      * inferenceId(_Mandatory_, _String_) - Inference identifier
+      * id(_Mandatory_, _String_) - Visualization identifier
+      * algorithm (_Mandatory_, _String_) - Algorithms used name.
+      * component(_Mandatory_, _Integer_) - Visualization component group.
+      * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
   * DISTANCES (To: Profile) - Expresses the distance, inferred by an analysis, to another profile within a graph.
     * Properties: 
       * id(_Mandatory_, _String_) - Inference identifier
@@ -128,6 +146,12 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Isolate identifier.
   * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
+* Relations:
+  * CONTAINS_DETAILS (To: IsolateDetails) - Expresses which are the properties, by version, of this isolate.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
 * Restrictions:
   * An isolate can only have one profile.
 
@@ -149,23 +173,41 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 
 ## Coordinate
 * Properties: 
-  * visualization (_Mandatory_, _String_) - Visualization identifier.
-  * analysis (_Mandatory_, _String_) - Analysis identifier.
   * x (_Mandatory_, _String_) - X axis value.
   * y (_Mandatory_, _String_) - Y axis value.
+
 ## Project
 * Properties: 
-  * id (_Unique_, _Mandatory_, _UUID_) - Project identifier.
+  * id (_Unique_, _Mandatory_, _String_) - Project identifier.
+* Relations:
+  * CONTAINS_DETAILS (To: ProjectDetails) - Expresses which are the properties, by version, of this project.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
+  * CONTAINS (To: Allele) - Expresses which alleles this project has.
+  * CONTAINS (To: Dataset) - Expresses which datasets this project has.
+
+## ProjectDetails
+* Properties: 
   * description (_String_) - Project description.
   * name (_Mandatory_, _String_) - Project name.
 * Relations:
-  * CONTAINS (To: Allele) - Expresses which alleles this project has.
-  * CONTAINS (To: Dataset) - Expresses which datasets this project has.
-  * HAS (To: Dataset) - Expresses which public datasets have analysis related to this project.
+  * HAS (To: User) - Expresses which users have access to this project.
+
 ## User
 * Properties: 
   * id (_Unique_, _Mandatory_, _UUID_) - User identifier.
   * Provider (_Mandatory_, _String_) - User identity provider.
-  * Type (_Mandatory_, _String_) - User type.
+* Relations:
+  * CONTAINS_DETAILS (To: UserDetails) - Expresses which are the properties, by version, of this user.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
 * Restrictions:
-  * Type must be either user or admin.
+  * role must be either 'user' or 'admin'.
+
+## UserDetails
+* Properties: 
+  * role(_String_) - User role.
