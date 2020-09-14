@@ -121,6 +121,8 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
   * HAS (To: Allele) - Expresses which alleles define this profile.
     * Properties: 
       * version (_Mandatory_, _Integer_) - Expresses the version of the allele that composes this profile.
+      * part (_Mandatory_, _Integer_) - Part of the schema that this allele defines.
+      * total (_Mandatory_, _Integer_) - Total of alleles needed to compose the schema for a profile.
 
 ## Isolate
 * Properties: 
