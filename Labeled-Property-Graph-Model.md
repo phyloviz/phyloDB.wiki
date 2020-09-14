@@ -191,9 +191,12 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 ## ProjectDetails
 * Properties: 
   * description (_String_) - Project description.
+  * type (_Mandatory_, _String_) - Project type.
   * name (_Mandatory_, _String_) - Project name.
 * Relations:
   * HAS (To: User) - Expresses which users have access to this project.
+* Restrictions:
+  * Type must be 'public' or 'private'.
 
 ## User
 * Properties: 
@@ -205,9 +208,9 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
       * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
       * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
       * version (_Mandatory_, _Integer_) - Number of the version of this detail.
-* Restrictions:
-  * role must be either 'user' or 'admin'.
 
 ## UserDetails
 * Properties: 
-  * role(_String_) - User role.
+  * role (_String_) - User role.
+* Restrictions:
+  * role must be either 'user' or 'admin'.
