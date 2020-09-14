@@ -8,32 +8,76 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 ***
 
 # Domain description
+
 ## Taxon
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Taxonomic unit identifier.
-  * description (_String_) - Taxonomic unit description.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
   * CONTAINS (To: Locus) - Expresses which loci compose this taxonomic unit.
+  * CONTAINS_DETAILS (To: TaxonDetails) - Expresses which are the properties, by version, of this taxonomic unit.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then its the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
+
+## TaxonDetails
+* Properties: 
+  * description (_String_) - Taxonomic unit description.
+
 ## Locus
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Locus identifier.
-  * description (_String_) - Locus description.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
   * CONTAINS (To: Allele) - Expresses which alleles compose this taxonomic unit.
+  * CONTAINS_DETAILS (To: LocusDetails) - Expresses which are the properties, by version, of this locus.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then its the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
+
+## LocusDetails
+* Properties: 
+  * description (_String_) - Locus description.
+
 ## Allele
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Allele identifier.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
+* Relations:
+  * CONTAINS_DETAILS (To: AlleleDetails) - Expresses which are the properties, by version, of this allele.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then its the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
+
+## AlleleDetails
+* Properties: 
   * sequence (_String_) - Allele sequence.
+
 ## Schema
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Schema identifier.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
+* Relations:
+  * CONTAINS_DETAILS (To: SchemaDetails) - Expresses which are the properties, by version, of this schema.
+    * Properties: 
+      * from (_Mandatory_, _Date_) - Expresses the date that this detail was created.
+      * to (_Date_) - Expresses the date until this detail was the current version. If doesn't exist then it's the current detail.
+      * version (_Mandatory_, _Integer_) - Number of the version of this detail.
+* Restrictions:
+  * A schema must contain only loci of the same taxonomic unit.
+
+## SchemaDetails
+* Properties: 
   * description (_String_) - Schema description.
 * Relations:
   * HAS (To: Locus) - Expresses which loci compose this schema.
     * Properties: 
-      * part (_Mandatory_, _Integer_) - Expresses the order of the locus in the schema
-* Restrictions:
-  * A schema must contain only loci of the same taxonomic unit.
+      * part (_Mandatory_, _Integer_) - Expresses the order of the locus in the schema.
+      * version (_Mandatory_, _Integer_) - Expresses the version of the loci that composes this schema.
+
 ## Dataset
 * Properties: 
   * id (_Unique_, _Mandatory_, _UUID_) - Dataset identifier.
