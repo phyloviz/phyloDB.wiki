@@ -127,18 +127,26 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 ## Isolate
 * Properties: 
   * id (_Unique_, _Mandatory_, _String_) - Isolate identifier.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
+* Restrictions:
+  * An isolate can only have one profile.
+
+## IsolateDetails
+* Properties: 
   * description (_String_) - Isolate description.
 * Relations:
   * HAS (To: Ancillary) - Expresses which ancillary details this isolate has.
   * HAS (To: Profile) - Expresses which allelic profiles this isolate has.
-* Restrictions:
-  * An isolate can only have one profile.
+    * Properties: 
+      * version (_Mandatory_, _Integer_) - Expresses the version of the profile that relates to this isolate.
+
 ## Ancillary
 * Properties: 
   * key (_Mandatory_, _String_) - Ancillary detail key.
   * value (_Mandatory_, _String_) - Ancillary detail value.
 * Restrictions:
   * The key and value attribute must be unique as a set.
+
 ## Coordinate
 * Properties: 
   * visualization (_Mandatory_, _String_) - Visualization identifier.
