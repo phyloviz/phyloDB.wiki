@@ -80,14 +80,22 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
 
 ## Dataset
 * Properties: 
-  * id (_Unique_, _Mandatory_, _UUID_) - Dataset identifier.
-  * name (_String_) - Dataset name.
+  * id (_Unique_, _Mandatory_, _String_) - Dataset identifier.
+  * deprecated (_Mandatory_, _Boolean_) - Deprecated flag.
 * Relations:
-  * HAS (To: Schema) - Expresses which schema this dataset follows.
   * CONTAINS (To: Profile) - Expresses which allelic profiles exist in this dataset.
   * CONTAINS (To: Isolate) - Expresses which isolates exist in this dataset.
 * Restrictions:
   * A dataset must follow one schema.
+
+## DatasetDetails
+* Properties: 
+  * name (_String_) - Dataset name.
+* Relations:
+  * HAS (To: Schema) - Expresses which is the schema that this dataset follows.
+    * Properties: 
+      * version (_Mandatory_, _Integer_) - Expresses the version of the schema that composes this dataset.
+
 ## Profile
 * Properties: 
   * id (_Unique_, _Mandatory_, _UUID_) - Allelic profile identifier.
