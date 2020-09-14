@@ -1,5 +1,3 @@
-## Welcome to the phyloDB wiki!
-
 This wiki provides:
 * Several architectural views
 * Deployment instructions
