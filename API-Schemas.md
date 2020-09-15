@@ -11,7 +11,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -54,7 +54,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -118,7 +118,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 --data-raw '{
 	"taxon_id": "bbacilliformis",
 	"id": "mlst7",
@@ -148,7 +148,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schem
   * **Example:** 
 ```
 curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
