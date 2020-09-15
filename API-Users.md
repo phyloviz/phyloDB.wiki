@@ -9,7 +9,7 @@
   * **Example:** 
 ```
 curl --location --request GET 'http://localhost:8080/users?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -52,7 +52,7 @@ curl --location --request GET 'http://localhost:8080/users?provider=google'
   * **Example:** 
 ```
 curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -111,7 +111,7 @@ curl --location --request GET 'http://localhost:8080/users/example1@gmail.com?pr
 ```
 curl --location --request PUT 'http://localhost:8080/users/example1@gmail.com?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
+--header 'Authorization: Bearer {Access Token} '
 --data-raw '{
    "email": "example1@gmail.com", 
    "provider": "google", 
@@ -140,7 +140,7 @@ curl --location --request PUT 'http://localhost:8080/users/example1@gmail.com?pr
   * **Example:** 
 ```
 curl --location --request DELETE 'http://localhost:8080/users/example1@gmail.com?provider=google
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
