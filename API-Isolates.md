@@ -12,7 +12,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -56,7 +56,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/1?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -111,7 +111,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/files?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -190,7 +190,7 @@ id   isolate	country    continent   ST
 ```
 curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/files?provider=google'
 --header 'Content-Type: multipart/form-data'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
 ```
 
@@ -271,7 +271,7 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/1?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
