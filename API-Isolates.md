@@ -141,7 +141,7 @@ id   isolate	country    continent   ST
     * project (_String_) Project identifier
     * dataset (_String_) Dataset identifier
     * isolate (_String_) Isolate identifier
-  * **Content:** ?
+  * **Content:** An object with the information of the isolate
   * **Content Type:**
     * application/json
   * **Schema:** 
@@ -155,12 +155,15 @@ id   isolate	country    continent   ST
 ```
   * **Example:**
 ```
-{
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/1?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "id": "1",
    "description": "Example isolate",
    "profile": "1",
    "ancillaries": [{ "key": "country", "value": "Portugal"}]
-}
+}'
 ```
 
 **Success Response:**
@@ -233,6 +236,13 @@ curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Content:** A file with isolates
   * **Content Type:**
     * multipart/form-data
+  * **Example:**
+```
+curl --location --request PUT 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/isolates/files?provider=google'
+--header 'Content-Type: multipart/form-data'
+--header 'Authorization: Bearer {Access Token}'
+--form 'file=@/filelocation/filename.txt'
+```
 
 **Success Response:**
   * **Status Code:** 200 OK
