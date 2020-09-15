@@ -12,7 +12,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -62,11 +62,14 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
   * **Example:**
 ```
-{
+curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs?provider=google'
+--header 'Content-Type: application/json'
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "analysis": "inference",
    "algorithm": "goeburst",
    "parameters" ["eb6e9c65-8230-4b75-9ecf-d7d453b67102", 3]
-}
+}'
 ```
 
 **Success Response:**
@@ -106,7 +109,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs/6c5ceae3-a745-4601-bc83-99a6a11194bdprovider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
