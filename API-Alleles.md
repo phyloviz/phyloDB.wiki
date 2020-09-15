@@ -13,7 +13,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -59,7 +59,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -112,7 +112,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/files?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -185,7 +185,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
 ```
 
@@ -232,7 +232,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
 curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
 ```
 
@@ -274,7 +274,7 @@ curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
