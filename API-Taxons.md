@@ -9,7 +9,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/taxons?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -51,7 +51,7 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -105,11 +105,11 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
---data-raw {
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "id": "bbacilliformis",
    "description": "Example taxon"
-}
+}'
 ```
 
 **Success Response:**
@@ -131,7 +131,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provi
   * **Example:** 
 ```
 curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
