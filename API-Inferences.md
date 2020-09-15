@@ -12,7 +12,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/inferences?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -55,7 +55,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/inferences/4af95b39-7ca8-40f8-87f8-617dd961fb73?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -111,7 +111,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
 curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/inferences?provider=google'
 --header 'Content-Type: multipart/form-data'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
 ```
 
@@ -151,7 +151,7 @@ curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42c
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/inferences/4af95b39-7ca8-40f8-87f8-617dd961fb73?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
