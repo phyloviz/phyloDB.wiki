@@ -11,7 +11,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -54,7 +54,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -111,11 +111,11 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
 curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
---data-raw {
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "id": "ftsZ",
    "description": "Example locus"
-}
+}'
 ```
 
 **Success Response:**
@@ -138,7 +138,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Example:**
 ```
 curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
