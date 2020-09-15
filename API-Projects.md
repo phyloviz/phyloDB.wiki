@@ -9,7 +9,7 @@
 ```
 curl --location --request GET 'http://localhost:8080/projects?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -51,7 +51,7 @@ curl --location --request GET 'http://localhost:8080/projects?provider=google'
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842?provider=google'
 --header 'Content: application/json'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
@@ -112,14 +112,14 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 ```
 curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b-a8a7-5800a633668a?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
---data-raw {
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "id": "b0145762-abb8-438b-a8a7-5800a633668a",
    "name": "Example Project",
    "visibility": "private",
    "description": "Example project, but changed",
    "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
-}
+}'
 ```
 
 **Success Response:**
@@ -152,13 +152,13 @@ curl --location --request PUT 'http://localhost:8080/projects/b0145762-abb8-438b
 ```
 curl --location --request POST 'http://localhost:8080/projects?provider=google'
 --header 'Content-Type: application/json'
---header 'Authorization: Bearer {Access Token} 
---data-raw {
+--header 'Authorization: Bearer {Access Token}'
+--data-raw '{
    "name": "Example Project",
    "visibility": "private",
    "description": "Example project, but new",
    "users": [{"email": "example1@gmail.com", "provider": "google"}, ...]
-}
+}'
 ```
 
 **Success Response:**
@@ -195,7 +195,7 @@ curl --location --request POST 'http://localhost:8080/projects?provider=google'
   * **Example:** 
 ```
 curl --location --request DELETE 'http://localhost:8080/projects/b0145762-abb8-438b-a8a7-5800a633668a?provider=google'
---header 'Authorization: Bearer {Access Token}
+--header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
