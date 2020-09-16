@@ -6,7 +6,7 @@ To use Docker to deploy our solution, the following steps must be performed:
    
       The algorithms project contains the user defined procedures that shall be used by the Neo4j database. To build the respective jar of this project, it is needed to execute the command ``` mvn package -Dmaven.test.skip=true ``` on the algorithms project folder. This will produce a jar at /target directory.
 
-      The phylodb project contains the api. To build the respective jar of this project, it is needed to execute the command ``` gradlew bootJar ``` on the phylodb project folder. This will produce a jar at build/libs directory.
+      The phylodb project contains the api. To build the respective jar of this project, it is needed to execute the command ``` gradlew bootJar ``` on the phylodb project folder. This will produce a jar at build/libs directory. (For this example to work, the key spring.data.neo4j.uri, in application.properties, must have the value bolt://db:7687)
 
 
 2. **Download apoc jar**
