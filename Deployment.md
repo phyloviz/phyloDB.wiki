@@ -48,7 +48,7 @@ To use Docker to deploy our solution, the following steps must be performed:
 
 5. **Run docker-compose file**
 
-   Now we run our containers with the database and application. To do so, we need to navigate to the first solution folder and run the command  ```DB_PATH=$HOME/instance1/db APP_PATH=$HOME/instance1/app docker-compose up -d```. This will start two containers, one with the phylodb application and the other with the Neo4j database. The ```DB_PATH=$HOME/instance1/db``` and ```APP_PATH=$HOME/instance1/app``` are the directories that we created before and will now be used to bind mount. We also need to make sure that the database connection at application properties of phylodb project contains the name of the database service used in docker-compose file. At this moment we have our solution up and running. 
+   Now we run our containers with the database and application. To do so, we need to navigate to the first solution folder and run the command  ```USER=$(id -u):$(id -g) DB_PATH=$HOME/instance1/db APP_PATH=$HOME/instance1/app docker-compose up -d```. This will start two containers, one with the phylodb application and the other with the Neo4j database. The ```USER=$(id -u):$(id -g)``` means that the container user will have the same permissions as the current user, the ```DB_PATH=$HOME/instance1/db``` and ```APP_PATH=$HOME/instance1/app``` are the directories that we created before and will now be used to bind mount. We also need to make sure that the database connection at application properties of phylodb project contains the name of the database service used in docker-compose file. At this moment we have our solution up and running. 
 
 6. **Initiate database**
 
