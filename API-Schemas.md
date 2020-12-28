@@ -10,7 +10,6 @@
   * **Example:** 
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -53,7 +52,6 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
   * **Example:** 
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
