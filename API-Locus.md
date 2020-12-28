@@ -10,7 +10,6 @@
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -53,7 +52,6 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
