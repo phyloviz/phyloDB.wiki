@@ -12,7 +12,6 @@
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -58,7 +57,6 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -111,7 +109,6 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/files?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
