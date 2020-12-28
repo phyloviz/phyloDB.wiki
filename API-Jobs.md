@@ -11,7 +11,6 @@
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/jobs?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
