@@ -11,7 +11,6 @@
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -55,7 +54,6 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/1?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -108,7 +106,6 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
   * **Example:**
 ```
 curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc-a3aa-063bb42bb842/datasets/eb6e9c65-8230-4b75-9ecf-d7d453b67102/profiles/files?provider=google'
---header 'Content: application/json'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
