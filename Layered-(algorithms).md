@@ -1,0 +1,1 @@
+<p align="center"><img src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/algorithms-layered.png"/></p>
