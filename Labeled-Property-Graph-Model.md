@@ -1,6 +1,6 @@
 # Graph Model
 <p align="center">
-  <img src="https://github.com/Brunovski/PhyloDB/blob/master/wiki/images/phylodb-datamodel.png">
+  <img src="https://github.com/phyloviz/PhyloDB/blob/master/wiki/images/phylodb-datamodel.png">
 </p>
 
 This architecture follows the concepts presented in [Neo4j documentation](https://neo4j.com/developer/guide-data-modeling/)

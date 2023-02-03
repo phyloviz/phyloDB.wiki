@@ -7,7 +7,7 @@ Once a user is authenticated with google, it can now use the access token return
 <br>
 <br>
 <p align="center">
-  <img width="50%" height="50%" src="https://github.com/Brunovski/phyloDB/blob/master/wiki/images/authenticationworkflow.png">
+  <img width="50%" height="50%" src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/authenticationworkflow.png">
 </p>
 <br>
 <br>
