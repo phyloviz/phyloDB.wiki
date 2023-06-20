@@ -21,7 +21,7 @@
 **API**
 * [Users](https://github.com/phyloviz/phyloDB/wiki/API-Users)
 * [Projects](https://github.com/phyloviz/phyloDB/wiki/API-Projects)
-* [Taxons](https://github.com/phyloviz/phyloDB/wiki/API-Taxons)
+* [Taxa](https://github.com/phyloviz/phyloDB/wiki/API-Taxa)
 * [Locus](https://github.com/phyloviz/phyloDB/wiki/API-Locus)
 * [Alleles](https://github.com/phyloviz/phyloDB/wiki/API-Alleles)
 * [Schemas](https://github.com/phyloviz/phyloDB/wiki/API-Schemas)

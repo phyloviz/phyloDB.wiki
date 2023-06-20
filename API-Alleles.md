@@ -1,4 +1,4 @@
-**GET /taxons/{taxon}/loci/{locus}/alleles**
+**GET /taxa/{taxon}/loci/{locus}/alleles**
 ----
 **Description:** Retrieves the specified page of alleles
 
@@ -11,7 +11,7 @@
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ/alleles?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -42,7 +42,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**GET /taxons/{taxon}/loci/{locus}/alleles/{allele}**
+**GET /taxa/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Retrieves the specified allele
 
@@ -56,7 +56,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -95,7 +95,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**GET /taxons/{taxon}/loci/{locus}/alleles/files**
+**GET /taxa/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** Retrieves the specified page of alleles in a FASTA formatted string
 
@@ -108,7 +108,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
     * project (_String_, _Optional_) Project identifier. Default value is null
   * **Example:**
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/files?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ/alleles/files?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -129,7 +129,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**PUT /taxons/{taxon}/loci/{locus}/alleles/{allele}**
+**PUT /taxa/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Stores the specified allele
 
@@ -165,7 +165,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**PUT /taxons/{taxon}/loci/{locus}/alleles/files**
+**PUT /taxa/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** Stores the alleles of the file
 
@@ -180,7 +180,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
     * multipart/form-data
   * **Example:**
 ```
-curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
+curl --location --request PUT 'http://localhost:8080/taxa/bbacilliformis/loci/glpF/alleles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
 --header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
@@ -212,7 +212,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**POST /taxons/{taxon}/loci/{locus}/alleles/files**
+**POST /taxa/{taxon}/loci/{locus}/alleles/files**
 ----
 **Description:** Stores the non-existing alleles of the file
 
@@ -227,7 +227,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
     * multipart/form-data
   * **Example:**
 ```
-curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci/glpF/alleles/files?provider=google'
+curl --location --request POST 'http://localhost:8080/taxa/bbacilliformis/loci/glpF/alleles/files?provider=google'
 --header 'Content-Type: multipart/form-data'
 --header 'Authorization: Bearer {Access Token}'
 --form 'file=@/filelocation/filename.txt'
@@ -259,7 +259,7 @@ curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci
 
 **Role:** _User_
 
-**DELETE /taxons/{taxon}/loci/{locus}/alleles/{allele}**
+**DELETE /taxa/{taxon}/loci/{locus}/alleles/{allele}**
 ----
 **Description:** Deprecates the specified allele
 
@@ -270,7 +270,7 @@ curl --location --request POST 'http://localhost:8080/taxons/bbacilliformis/loci
     * allele (_String_) Allele identifier
   * **Example:**
 ```
-curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
+curl --location --request DELETE 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ/alleles/1?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 

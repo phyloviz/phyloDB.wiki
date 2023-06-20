@@ -1,4 +1,4 @@
-**GET /taxons/{taxon}/loci**
+**GET /taxa/{taxon}/loci**
 ----
 **Description:** Retrieves the specified page of loci
 
@@ -9,7 +9,7 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:**
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/loci?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -39,7 +39,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
 
 **Role:** _User_
 
-**GET /taxons/{taxon}/loci/{locus}**
+**GET /taxa/{taxon}/loci/{locus}**
 ----
 **Description:** Retrieves the specified locus
 
@@ -51,7 +51,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci?
     * version (_Integer_, _Optional_) Version of the locus information. Default value is the current version
   * **Example:**
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -87,7 +87,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _User_
 
-**PUT /taxons/{taxon}/loci/{locus}**
+**PUT /taxa/{taxon}/loci/{locus}**
 ----
 **Description:** Stores the specified locus
 
@@ -107,7 +107,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/loci/
 ```
   * **Example:**
 ```
-curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
+curl --location --request PUT 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ?provider=google'
 --header 'Content-Type: application/json'
 --header 'Authorization: Bearer {Access Token}'
 --data-raw '{
@@ -125,7 +125,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
 
 **Role:** _Admin_
 
-**DELETE /taxons/{taxon}/loci/{locus}**
+**DELETE /taxa/{taxon}/loci/{locus}**
 ----
 **Description:** Deprecates the specified locus
 
@@ -135,7 +135,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/loci/
     * locus (_String_) Locus identifier
   * **Example:**
 ```
-curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/loci/ftsZ?provider=google'
+curl --location --request DELETE 'http://localhost:8080/taxa/bbacilliformis/loci/ftsZ?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 

@@ -1,4 +1,4 @@
-**GET /taxons/{taxon}/schemas**
+**GET /taxa/{taxon}/schemas**
 ----
 **Description:** Retrieves the specified page of schemas
 
@@ -9,7 +9,7 @@
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:** 
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/schemas?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -39,7 +39,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 
 **Role:** _User_
 
-**GET /taxons/{taxon}/schemas/{schema}**
+**GET /taxa/{taxon}/schemas/{schema}**
 ----
 **Description:** Retrieves the specified schema
 
@@ -51,7 +51,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
     * version (_Integer_, _Optional_) Version of the schema information. Default value is the current version
   * **Example:** 
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis/schemas/mlst7?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -91,7 +91,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 
 **Role:** _User_
 
-**PUT /taxons/{taxon}/schemas/{schema}**
+**PUT /taxa/{taxon}/schemas/{schema}**
 ----
 **Description:** Stores the specified schema. It stores the schema only if all the composing loci exist and a different schema with the same loci doesn't exist already.
 
@@ -114,7 +114,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis/schem
 ```
   * **Example:** 
 ```
-curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+curl --location --request PUT 'http://localhost:8080/taxa/bbacilliformis/schemas/mlst7?provider=google'
 --header 'Content-Type: application/json'
 --header 'Authorization: Bearer {Access Token}'
 --data-raw '{
@@ -135,7 +135,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schem
 
 **Role:** _Admin_
 
-**DELETE /taxons/{taxon}/schemas/{schema}**
+**DELETE /taxa/{taxon}/schemas/{schema}**
 ----
 **Description:** Deprecates the specified schema
 
@@ -145,7 +145,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis/schem
     * schema (_String_) Schema identifier
   * **Example:** 
 ```
-curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis/schemas/mlst7?provider=google'
+curl --location --request DELETE 'http://localhost:8080/taxa/bbacilliformis/schemas/mlst7?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
