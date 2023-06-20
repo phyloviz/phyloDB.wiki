@@ -1,19 +1,19 @@
-**GET /taxons**
+**GET /taxa**
 ----
-**Description:** Retrieves the specified page of taxons
+**Description:** Retrieves the specified page of taxa
 
 **Request:**
   * **Query String:**
     * page (_Integer_, _Optional_) Page to retrieve. Default value is 0
   * **Example:** 
 ```
-curl --location --request GET 'http://localhost:8080/taxons?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
 **Success Response:**
   * **Status Code:** 200 OK
-  * **Content:** A list of objects with the resumed information of the taxons
+  * **Content:** A list of objects with the resumed information of the taxa
   * **Content Type:**
     * application/json
   * **Schema:** 
@@ -37,7 +37,7 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
 
 **Role:** _User_
 
-**GET /taxons/{taxon}**
+**GET /taxa/{taxon}**
 ----
 **Description:** Retrieves the specified taxon
 
@@ -48,7 +48,7 @@ curl --location --request GET 'http://localhost:8080/taxons?provider=google'
     * version (_Integer_, _Optional_) Version of the taxon information. Default value is the current version
   * **Example:** 
 ```
-curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provider=google'
+curl --location --request GET 'http://localhost:8080/taxa/bbacilliformis?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
@@ -82,7 +82,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 
 **Role:** _User_
 
-**PUT /taxons/{taxon}**
+**PUT /taxa/{taxon}**
 ----
 **Description:** Stores the specified taxon
 
@@ -101,7 +101,7 @@ curl --location --request GET 'http://localhost:8080/taxons/bbacilliformis?provi
 ```
   * **Example:** 
 ```
-curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provider=google'
+curl --location --request PUT 'http://localhost:8080/taxa/bbacilliformis?provider=google'
 --header 'Content-Type: application/json'
 --header 'Authorization: Bearer {Access Token}'
 --data-raw '{
@@ -119,7 +119,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provi
 
 **Role:** _Admin_
 
-**DELETE /taxons/{taxon}**
+**DELETE /taxa/{taxon}**
 ----
 **Description:** Deprecates the specified taxon
 
@@ -128,7 +128,7 @@ curl --location --request PUT 'http://localhost:8080/taxons/bbacilliformis?provi
     * taxon (_String_) Taxon identifier
   * **Example:** 
 ```
-curl --location --request DELETE 'http://localhost:8080/taxons/bbacilliformis?provider=google'
+curl --location --request DELETE 'http://localhost:8080/taxa/bbacilliformis?provider=google'
 --header 'Authorization: Bearer {Access Token}'
 ```
 
