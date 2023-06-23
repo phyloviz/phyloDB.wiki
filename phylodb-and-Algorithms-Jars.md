@@ -8,4 +8,5 @@ on the **phyloDB-master/algorithms** project folder.
 The produced jar will be **phyloDB-master/algorithms/target** directory. The algorithms project contains the user defined procedures that shall be used by the Neo4j database. With this step, the provided algorithms are packaged
 in a jar file. 
     2. _Jar for the phyloDB project_. **Make sure that your gradle and java are compatible**. To build the respective jar of this project, it is needed to execute the command ```gradlew bootJar``` on the **phyloDB-master/phylodb** project folder. Note, in mac the command is ```.\gradlew bootJar```. This will produce a jar at **phyloDB/build/libs** directory. The phylodb project contains the api. **Note:**. for this example to work, the key ```spring.data.neo4j.uri```, in ```application.properties``` file , must have the value ```bolt://database_host:7687```, where database_host must be replaceable for the host of the database.
-3. 
+
+Alternatively, you can use these jars (...), build with Java ... and Grade ..., where the database host is localhost. 
