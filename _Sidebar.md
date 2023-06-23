@@ -2,6 +2,7 @@
 
 **<h2>[Deployment guide](https://github.com/phyloviz/phyloDB/wiki/Deployment-guide)</h2>**
 * [phyloDB and Algorithms Jars](https://github.com/phyloviz/phyloDB/wiki/phylodb-Jars)
+* [create and edit folders](https://github.com/phyloviz/phyloDB/wiki/Folders)
 * [Deployment](https://github.com/phyloviz/phyloDB/wiki/Deployment)
 
 ***
