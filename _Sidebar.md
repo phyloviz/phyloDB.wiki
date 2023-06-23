@@ -1,7 +1,7 @@
 **Deployment**
 * [Deployment](https://github.com/phyloviz/phyloDB/wiki/Deployment)
 
-**[API documentation] (https://github.com/phyloviz/phyloDB/wiki/API-documentation)**
+**[API documentation](https://github.com/phyloviz/phyloDB/wiki/API-documentation)**
 * [Users](https://github.com/phyloviz/phyloDB/wiki/API-Users)
 * [Projects](https://github.com/phyloviz/phyloDB/wiki/API-Projects)
 * [Taxa](https://github.com/phyloviz/phyloDB/wiki/API-Taxa)
