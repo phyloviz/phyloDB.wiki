@@ -1,6 +1,7 @@
 
 
 **<h2>[Deployment guide](https://github.com/phyloviz/phyloDB/wiki/Deployment-guide)</h2>**
+* [phyloDB](https://github.com/phyloviz/phyloDB/wiki/phylodb-Jars)
 * [Deployment](https://github.com/phyloviz/phyloDB/wiki/Deployment)
 
 ***
