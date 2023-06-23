@@ -3,7 +3,7 @@ The solution will hold data such as, database data, logs, plugins and configurat
 1. Download the [Neo4j apoc](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases) jar.
 
 
-2. Create the following folders with this structure:
+2. Create the following folders with this structure, if is a subdirectory of directory home (that depends on the operating system):
    ```
    \$HOME\instance1
       \db
@@ -13,6 +13,12 @@ The solution will hold data such as, database data, logs, plugins and configurat
       \app
          \logs
    ```
+Example, where instance1 directory is named as MYphylo:
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/b85174da-0782-4378-ac3b-5d657bc51440, width=800, height=200>
+
+ 
+
 
 3. **Copy algorithms and apoc jars to bind mount plugin folder**. Then we will have our folder structure as the following:
    ```
