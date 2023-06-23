@@ -1,6 +1,8 @@
 **Deployment**
 * [Deployment](https://github.com/phyloviz/phyloDB/wiki/Deployment)
 
+***
+
 **[API documentation](https://github.com/phyloviz/phyloDB/wiki/API-documentation)**
 * [Users](https://github.com/phyloviz/phyloDB/wiki/API-Users)
 * [Projects](https://github.com/phyloviz/phyloDB/wiki/API-Projects)
@@ -15,6 +17,8 @@
 * [Visualizations](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations)
 * [Jobs](https://github.com/phyloviz/phyloDB/wiki/API-Jobs)
 
+***
+
 **Architecture**
 * PhyloDB
    * [Data Model](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model)
@@ -28,6 +32,8 @@
    * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(algorithms))
    * [Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(algorithms))
 * [Client-Server](https://github.com/phyloviz/PhyloDB/wiki/Client-Server)
+
+***
 
 **Authentication**
 * [Authentication](https://github.com/phyloviz/phyloDB/wiki/Authentication)
