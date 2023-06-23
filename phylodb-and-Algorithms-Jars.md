@@ -1,5 +1,5 @@
 
-1. The first step is to assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible] https://docs.gradle.org/current/userguide/compatibility.html(https://docs.gradle.org/current/userguide/compatibility.html)
+1. The first step is to assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible](https://docs.gradle.org/current/userguide/compatibility.html)
 2. Download the source code of phyloDB. This will produce the file *phyloDB-master.zip*.
 3. Extract the previous file. Then you may do the following steps or in the command line or in and IDE such as IntelliJ.
 2. Then, build the respective jars: 
