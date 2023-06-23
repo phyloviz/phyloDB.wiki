@@ -1,5 +1,5 @@
 This wiki will help the user install, execute and extend phyloDB. The organization of this wiki is divided into 4 main sections:
-* Deployment guide, with instructions to deploy phyloDB in a server.
+* [Deployment guide](https://github.com/phyloviz/phyloDB/wiki/Deployment-guide), with instructions to deploy phyloDB in a server.
 * [API documentation](https://github.com/phyloviz/phyloDB/wiki/API-documentation), guides the user to both produce software using phyloDB
 * Authentication explanation
 * Architecture overview, which depicts several features of phyloDB and how to extend and improve functionalities of the current version of phyloDB.
