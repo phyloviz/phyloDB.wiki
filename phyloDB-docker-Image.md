@@ -9,3 +9,5 @@ Docker is a tool designed to make it easier to create, deploy, and run applicati
 
 3. **Run docker-compose file**. Now we run our containers with the database and application. To do so, we need to navigate to the first solution folder (```phyloDB-master```) and run the command  ```USER=$(id -u):$(id -g) DB_PATH=$HOME/instance1/db APP_PATH=$HOME/instance1/app docker-compose up -d```. 
 This will start two containers, one with the phylodb application and the other with the Neo4j database. The ```USER=$(id -u):$(id -g)``` means that the container user will have the same permissions as the current user. The ```DB_PATH=$HOME/instance1/db``` and ```APP_PATH=$HOME/instance1/app``` are the directories that we created before and will now be used to bind mount. We also need to make sure that the database connection at application properties of phylodb project contains the name of the database service used in docker-compose file. At this moment we have our solution up and running. 
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/54926fdc-621b-4b83-914f-5c1228fa0a80 width=400 height=300>
