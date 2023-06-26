@@ -1,6 +1,6 @@
 Database: schema initiation and login access data
 
-1 **Initialization scripts from browser ex: ```http://localhost:7474/browser/```
+1 **Initialization scripts from browser** ex: ```http://localhost:7474/browser/```
 
 or
 
