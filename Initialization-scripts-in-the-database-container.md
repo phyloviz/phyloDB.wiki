@@ -2,6 +2,17 @@ Database: schema initiation and login access data
 
 1 **Initialization scripts from browser** ex: ```http://localhost:7474/browser/```
 
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/4206e38f-5205-4043-8f72-3adc538bc636 width=800 height=500>
+
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/4dceb15a-434c-4476-a382-6eab5601b4c4 width=800 height=400>
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/a912fe48-a333-4507-b25b-38c60a1c5ec4 width=800 height=400>
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/8e910a13-7f57-46e1-ab53-2df01c294aa0 width=800 height=400>
+
+
+
 or
 
 1. **Initialization scripts from command line**
