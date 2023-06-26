@@ -12,5 +12,5 @@ This will start two containers, one with the phylodb application and the other w
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/954d7162-0412-4de8-acaf-76e9dac34a22 width=400 height=300>
 
-
-http://localhost:7474/browser/
+you can also check that, for instance, the database is running on ```port 7474```. If using localhost, it can be ckecked in 
+```http://localhost:7474/browser/```
