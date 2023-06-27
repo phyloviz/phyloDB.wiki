@@ -10,11 +10,16 @@ For this **first step**, you first assure that you have [Java](https://www.java.
 2. Then, build the respective jars: 
     1. _Jar for the algorithms project_. To do that it is needed to execute the command  ```mvn package -Dmaven.test.skip=true``` 
 on the **phyloDB-master/algorithms** project folder.
-<img src=https://github.com/phyloviz/phyloDB/assets/1495120/295a7af9-8064-4f04-9390-779181ded512 width=700, height=500>
-
     2. _Jar for the phyloDB project_. **Make sure that your gradle and java are compatible**. To build the respective jar of this project, it is needed to execute the command ```bootJar``` on the **phyloDB-master/phylodb** project folder. 
 
+(i)
+
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/295a7af9-8064-4f04-9390-779181ded512 width=700, height=500>
+
+(ii)
+
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/84d34781-95a2-4631-9c4e-2edbff278c24 width=700, height=400>
+
 
  This will produce a jar at **phyloDB/build/libs** directory. The phylodb project contains the api. **Note:**. for this example to work, the key ```spring.data.neo4j.uri```, in ```application.properties``` file , must have the value ```bolt://database_host:7687```, where **database_host** must be replaceable for the host of the database.
 
