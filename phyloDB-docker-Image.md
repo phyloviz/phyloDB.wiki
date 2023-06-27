@@ -21,7 +21,8 @@ This will start two containers, one with the phylodb application and the other w
 You can also check that, for instance, the database is running on ```port 7474```. If using localhost, it can be ckecked in 
 ```http://localhost:7474/browser/```
 
-4. **Initiate database**. After the database is started we need to load the schema with an admin user. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
+4. **Initiate database**. After the database is started we need to load the schema with an admin user. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.  In the previous image, 'CONTAINER ID' is phylodb-master_db_1.
+
 
 ## 2. Using docker command line ##
 
@@ -38,5 +39,7 @@ You can also check that, for instance, the database is running on ```port 7474``
 
 4. **Initiate database**. After the database is started we need to load the schema with an admin user. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
 In the previous image, 'CONTAINER ID' is ```phylodb-master_db_1```.
+
+Next the last step, namely [Step 4](https://github.com/phyloviz/phyloDB/wiki/Initialization-scripts-in-the-database-container).
 
 
