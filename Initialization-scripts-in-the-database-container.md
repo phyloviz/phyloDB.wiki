@@ -1,4 +1,4 @@
-After doing [Step 3](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Image), follow this **Step 4**. In this Step we will initiate the database schema and update login access data. You can do it by ** following or instructions from 1 or instructions from 2**.
+After doing [Step 3](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Image), follow this **Step 4**. In this Step we will initiate the database schema and update login access data. You can do it by **following or instructions from 1 or instructions from 2**.
 
 ##  1 Initialization scripts from browser ##
 
