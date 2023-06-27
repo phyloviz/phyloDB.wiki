@@ -1,6 +1,9 @@
-Database: schema initiation and login access data
+After doing [Step 3](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Image), follow this **Step 4**. In this Step we will initiate the database schema and update login access data. You can do it by ** following or instructions from 1 or instructions from 2**.
 
-1 **Initialization scripts from browser** ex: ```http://localhost:7474/browser/```
+##  1 Initialization scripts from browser ##
+
+
+ex: ```http://localhost:7474/browser/```
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/4206e38f-5205-4043-8f72-3adc538bc636 width=800 height=500>
 
