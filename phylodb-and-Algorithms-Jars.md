@@ -34,4 +34,6 @@ Alternatively, you can use these jars from release https://github.com/phyloviz/p
 2. Extract the previous file.
 3. Put the ```algorithms-1.0jar``` on the **phyloDB-master/algorithms/target** project folder.
 4. Put the ```phylodb-1-0-0.jar```on the the **phyloDB-master/phylodb** project folder. 
+
+You can then proceed to [Step 2](https://github.com/phyloviz/phyloDB/wiki/Folders)
    
