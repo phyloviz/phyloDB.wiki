@@ -1,5 +1,5 @@
 
-For this **first step**, you first assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible](https://docs.gradle.org/current/userguide/compatibility.html). Then, you can **follow the instructions 1, 2 o simply 3 use the jars previously generated for testing in localhost**.
+For this **first step**, you first assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible](https://docs.gradle.org/current/userguide/compatibility.html). Then, you can  **follow or the instructions from 1, or from 2 or from 3 that simply use the jars previously generated for testing in localhost**.
 
 ## 1. Using an IDE - IntelliJ ##
 
