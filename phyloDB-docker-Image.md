@@ -37,5 +37,6 @@ You can also check that, for instance, the database is running on ```port 7474``
 ```http://localhost:7474/browser/```
 
 4. **Initiate database**. After the database is started we need to load the schema with an admin user. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
+In the previous image, 'CONTAINER ID' is ```phylodb-master_db_1```.
 
 
