@@ -1,5 +1,5 @@
-Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow packaging up an application with all the parts it needs, such as libraries and other dependencies, and deploy it as one package. By doing so, the application will run on any other Linux machine containing docker, regardless of any customised settings that machine might have that could differ from the machine used for writing and testing the code. To use Docker to deploy our solution, the following steps must be performed, after following guides [phyloDB and Algorithms Jars](https://github.com/phyloviz/phyloDB/wiki/phylodb-Jars) and
-[create and edit folders](https://github.com/phyloviz/phyloDB/wiki/Folders):
+[After doing [Step 2](https://github.com/phyloviz/phyloDB/wiki/Folders), follow this **Step 3**.
+Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow packaging up an application with all the parts it needs, such as libraries and other dependencies, and deploy it as one package. By doing so, the application will run on any other Linux machine containing docker, regardless of any customised settings that machine might have that could differ from the machine used for writing and testing the code.
 
 1. Start docker engine. For instance, docker desktop.
 
