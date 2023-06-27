@@ -5,7 +5,7 @@ Docker is a tool designed to make it easier to create, deploy, and run applicati
 
 1. Start docker engine. 
 
-2.  **Build phylodb docker image**. We must create our docker application image, to run the respective application container. To do so, we need to navigate to the phylodb project folder, open terminal and run the command ```docker build -t phylodb .```. This command will search for a dockerfile in the current directory, build the respective image and tag it as 'phylodb:latest'. **Note:** check if the docker file in 'phylodb\Dockerfile' has a java version consistent with previous steps.
+2.  **Build phylodb docker image**. We must create our docker application image, to run the respective application container. To do so, we need to navigate to the phylodb project folder, open terminal and run the command ```docker build -t phylodb .```. This command will search for a Dockerfile in the current directory, build the respective image and tag it as 'phylodb:latest'. **Note:** check if the Dockerfile in 'phylodb\Dockerfile' has a java version consistent with previous steps.
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/c4abaafb-5765-46fa-b666-1ee6d8589580  width=400 height=300>
 
