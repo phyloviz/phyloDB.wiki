@@ -30,8 +30,8 @@ in a jar file.
 
 ## 3. OR Using the jars previous generated for testing in localhost ##
 Alternatively, you can use these jars from release https://github.com/phyloviz/phyloDB/releases/tag/v1.0.0 where the ** database host** is localhost.  In this, case, for the next steps, it is necessary to:
-    1. Download the source code of phyloDB.
-    2. Extract the previous file.
-    3. Put the ```algorithms-1.0jar``` on the **phyloDB-master/algorithms/target** project folder.
-    4. Put the ```phylodb-1-0-0.jar```on the the **phyloDB-master/phylodb** project folder. 
+1. Download the source code of phyloDB.
+2. Extract the previous file.
+3. Put the ```algorithms-1.0jar``` on the **phyloDB-master/algorithms/target** project folder.
+4. Put the ```phylodb-1-0-0.jar```on the the **phyloDB-master/phylodb** project folder. 
    
