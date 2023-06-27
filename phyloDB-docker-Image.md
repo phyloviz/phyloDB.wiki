@@ -1,19 +1,17 @@
 After doing [Step 2](https://github.com/phyloviz/phyloDB/wiki/Folders), follow this **Step 3**.
-Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow packaging up an application with all the parts it needs, such as libraries and other dependencies, and deploy it as one package. By doing so, the application will run on any other Linux machine containing docker, regardless of any customised settings that machine might have that could differ from the machine used for writing and testing the code. **You can follow from 1, or from 2**.
+Docker is a tool designed to make it easier to create, deploy, and run applications by using containers. Containers allow packaging up an application with all the parts it needs, such as libraries and other dependencies, and deploy it as one package. By doing so, the application will run on any other Linux machine containing docker, regardless of any customised settings that machine might have that could differ from the machine used for writing and testing the code. **You can follow the instructions or from 1, or from 2**.
 
 ## 1. Using docker desktop ##
 
 1. Start docker engine. 
 
-2.  **Build phylodb docker image**. We must create our docker application image, to run the respective application container. To do so, we need to navigate to the phylodb project folder, open terminal and run the command ```docker build -t phylodb .```. This command will search for a dockerfile in the current directory, build the respective image and tag it as 'phylodb:latest'
+2.  **Build phylodb docker image**. We must create our docker application image, to run the respective application container. To do so, we need to navigate to the phylodb project folder, open terminal and run the command ```docker build -t phylodb .```. This command will search for a dockerfile in the current directory, build the respective image and tag it as 'phylodb:latest'. **Note:** check if the docker file in 'phylodb\Dockerfile' has a java version consistent with previous steps.
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/c4abaafb-5765-46fa-b666-1ee6d8589580  width=400 height=300>
 
-3. Check your docker engine resources. For this example, the resources are
+3. Check your docker engine resources. For this example, the resources can be:
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/5f650fd2-8467-4626-981e-0e7af1c9b9f1  width=400 height=300>
-
-4. Check if the docker file in 'phylodb\Dockerfile' has a java version consistent with previous steps.
 
 4. **Run docker-compose file**. Now we run our containers with the database and application. To do so, we need to navigate to the first solution folder (```phyloDB-master```) and run the command  ```USER=$(id -u):$(id -g) DB_PATH=$HOME/instance1/db APP_PATH=$HOME/instance1/app docker-compose up -d```. 
 This will start two containers, one with the phylodb application and the other with the Neo4j database. The ```USER=$(id -u):$(id -g)``` means that the container user will have the same permissions as the current user. The ```DB_PATH=$HOME/instance1/db``` and ```APP_PATH=$HOME/instance1/app``` are the directories that we created before and will now be used to bind mount. We also need to make sure that the database connection at application properties of phylodb project contains the name of the database service used in docker-compose file. At this moment we have our solution up and running. 
