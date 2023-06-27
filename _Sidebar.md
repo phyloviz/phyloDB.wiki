@@ -4,8 +4,7 @@
 1. [phyloDB and Algorithms Jars](https://github.com/phyloviz/phyloDB/wiki/phylodb-Jars)
 2. [create and edit folders](https://github.com/phyloviz/phyloDB/wiki/Folders)
 3. [phyloDB docker image](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Image)
-4. [Deployment](https://github.com/phyloviz/phyloDB/wiki/Deployment)
-5. [initialization scripts in the database container](https://github.com/phyloviz/phyloDB/wiki/Initialization-scripts-in-the-database-container)
+4. [initialization scripts in the database container](https://github.com/phyloviz/phyloDB/wiki/Initialization-scripts-in-the-database-container)
 
 ***
 
