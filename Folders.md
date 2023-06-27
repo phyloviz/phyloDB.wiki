@@ -34,3 +34,4 @@ Example, where instance1 directory is named as MYphylo:
       \app
          \logs
    ```
+You can then continue to [Step 3](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Image)
