@@ -11,7 +11,9 @@ Database: schema initiation and login access data
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/8e910a13-7f57-46e1-ab53-2df01c294aa0 width=800 height=400>
 
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/d3f9d0f3-7f51-45a3-ae7b-9a6e3c7e6444 width=800 height=400>
 
+<img src=https://github.com/phyloviz/phyloDB/assets/1495120/6c7c2698-f984-4d7a-afff-e6bf2dda7270 width=800 height=400>
 
 or
 
