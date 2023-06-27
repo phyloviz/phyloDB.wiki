@@ -1,3 +1,4 @@
+After doing [Step 1](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars), Step 2 is Folders management.
 The solution will hold data such as, database data, logs, plugins and configuration, as well as the application logs. To maintain this data we must create the respective folders, that will be [bind mounted](https://docs.docker.com/storage/bind-mounts/) by docker later. We also need to  use the Neo4j apoc library, provides access to user-defined procedures and functions which extend the use of the [Cypher query language](https://neo4j.com/docs/cypher-manual/current/introduction/) into areas such as data integration, graph algorithms, and data conversion. Thus, we must follow these steps
 
 1. Download the [Neo4j apoc](https://github.com/neo4j-contrib/neo4j-apoc-procedures/releases) jar.
