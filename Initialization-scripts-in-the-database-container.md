@@ -18,9 +18,9 @@ ex: ```http://localhost:7474/browser/```
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/6c7c2698-f984-4d7a-afff-e6bf2dda7270 width=800 height=400>
 
-or
 
-1. **Initialization scripts from command line**
+
+## 2. OR Initialization scripts from command line ##
 
    After the database is started we need to initiate it with an admin user and with the schema. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
 
