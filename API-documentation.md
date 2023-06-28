@@ -9,11 +9,11 @@ deploy and run different inference and visualization optimizing algorithms over 
 |/projects/{project} |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Projects#get-projectsproject), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Projects#put-projectsproject), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Projects#delete-projectsproject) |
 |/projects/{project}/datasets | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#get-projectsprojectdatasets), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#post-projectsprojectdatasets) |
 |/projects/{project}/datasets/{dataset} | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#get-projectsprojectdatasetsdataset), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#put-projectsprojectdatasetsdataset), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#delete-projectsprojectdatasetsdataset)|
-|/projects/{project}/datasets/{dataset}/profiles | GET |
-|/projects/{project}/datasets/{dataset}/profiles/{profile} | GET, PUT, DELETE |
-|/projects/{project}/datasets/{dataset}/profiles/files |	GET, PUT, POST |
-|/projects/{project}/datasets/{dataset}/isolates |	GET |
-|/projects/{project}/datasets/{dataset}/isolates/{isolate} |	GET, PUT, DELETE|
+|/projects/{project}/datasets/{dataset}/profiles | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Profiles) |
+|/projects/{project}/datasets/{dataset}/profiles/{profile} | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#get-projectsprojectdatasetsdatasetprofilesprofile), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#put-projectsprojectdatasetsdatasetprofilesprofile), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#delete-projectsprojectdatasetsdatasetprofilesprofile) |
+|/projects/{project}/datasets/{dataset}/profiles/files |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#get-projectsprojectdatasetsdatasetprofilesfiles), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#put-projectsprojectdatasetsdatasetprofilesfiles), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#post-projectsprojectdatasetsdatasetprofilesfiles) |
+|/projects/{project}/datasets/{dataset}/isolates |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#get-projectsprojectdatasetsdatasetisolates) |
+|/projects/{project}/datasets/{dataset}/isolates/{isolate} |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#get-projectsprojectdatasetsdatasetisolatesisolate), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#put-projectsprojectdatasetsdatasetisolatesisolate), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#delete-projectsprojectdatasetsdatasetisolatesisolate)|
 |/projects/{project}/datasets/{dataset}/isolates/files	| GET, PUT, POST |
 |/projects/{project}/datasets/{dataset}/inferences	| GET, POST |
 |/projects/{project}/datasets/{dataset}/inferences/{inference}	|  GET, DELETE |
