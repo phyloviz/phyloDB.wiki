@@ -2,19 +2,30 @@ After doing [Step 3](https://github.com/phyloviz/phyloDB/wiki/phyloDB-docker-Ima
 
 ##  1 Initialization scripts from browser ##
 
+In this case, the database is hosted in localhost ```http://localhost:7474/browser/```, but as previously mentioned, it can be hosted in a given server. 
 
-ex: ```http://localhost:7474/browser/```
+1. Insert the username ```neo4j``` and password ```password``` (also configurable when setting up the database).
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/4206e38f-5205-4043-8f72-3adc538bc636 width=800 height=500>
 
+2. In the ```neo4j``` console, insert login access data (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_data.cypher) and then select ```run```.
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/4dceb15a-434c-4476-a382-6eab5601b4c4 width=800 height=400>
 
+We can then observe the result.
+
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/a912fe48-a333-4507-b25b-38c60a1c5ec4 width=800 height=400>
+
+
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/8e910a13-7f57-46e1-ab53-2df01c294aa0 width=800 height=400>
 
+3. In the ```neo4j``` console, insert the database schema (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_schema.cypher) 
+and then select ```run```.
+
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/d3f9d0f3-7f51-45a3-ae7b-9a6e3c7e6444 width=800 height=400>
+
+We can then observe the result.
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/6c7c2698-f984-4d7a-afff-e6bf2dda7270 width=800 height=400>
 
