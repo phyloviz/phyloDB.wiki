@@ -8,7 +8,7 @@ In this case, the database is hosted in localhost ```http://localhost:7474/brows
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/4206e38f-5205-4043-8f72-3adc538bc636 width=800 height=500>
 
-2. In the ```neo4j``` console, insert login access data (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_data.cypher) and then select ```run```.
+2. In the ```neo4j``` console, insert login access data by running this script (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_data.cypher).
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/4dceb15a-434c-4476-a382-6eab5601b4c4 width=800 height=400>
 
@@ -20,8 +20,7 @@ We can then observe the result.
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/8e910a13-7f57-46e1-ab53-2df01c294aa0 width=800 height=400>
 
-3. In the ```neo4j``` console, insert the database schema (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_schema.cypher) 
-and then select ```run```.
+3. In the ```neo4j``` console, insert the database schema by running this script (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_schema.cypher).
 
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/d3f9d0f3-7f51-45a3-ae7b-9a6e3c7e6444 width=800 height=400>
 
@@ -33,8 +32,14 @@ We can then observe the result.
 
 ## 2. OR Initialization scripts from command line ##
 
-   After the database is started we need to initiate it with an admin user and with the schema. These scripts are in the solution folder in '/scripts/init'. Now we need to run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container, and start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. Once this is executed, we can now run the initiation scripts to the database.
+   After the database is started we need to initiate it with an admin user and with the schema. These scripts are in the solution folder in '/scripts/init'. 
 
+1. Run the command ```docker exec -it {CONTAINER ID} bash ```, where the 'CONTAINER ID' is the id of the database container. (we can consult the 'CONTAINER ID' running the command ```docker ps```.
 
+2. Start the Neo4j cypher shell by running ```cypher-shell -u neo4j -p password```. 
+
+3. In the ```neo4j``` console, insert login access data by running this script (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_data.cypher)
+
+4. In the ```neo4j``` console, insert the database schema by running this script (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_schema.cypher) 
 
 There is a [video](https://www.youtube.com/watch?v=RWTc_ltefgU) which demonstrates how to deploy.
