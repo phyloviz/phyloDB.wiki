@@ -1,5 +1,5 @@
 
-For this **first step**, you first assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible](https://docs.gradle.org/current/userguide/compatibility.html). Then, you can  **follow or the instructions from 1, or from 2 or from 3, that simply use the jars previously generated for testing in localhost**.
+For this **first step**, it is necessary to assure that you have [Java](https://www.java.com/en/), [Maven](https://maven.apache.org/download.cgi) and [Gradle](https://gradle.org/install/) installed. Notice that Java and Gradle must be [compatible](https://docs.gradle.org/current/userguide/compatibility.html). Then, you can  **follow or the instructions from 1, or from 2 or from 3, that simply use the jars previously generated for testing phyloDB in localhost**.
 
 ## 1. Using an IDE - IntelliJ ##
 
@@ -21,7 +21,7 @@ on the **phyloDB-master/algorithms** project folder.
 <img src=https://github.com/phyloviz/phyloDB/assets/1495120/84d34781-95a2-4631-9c4e-2edbff278c24 width=700, height=400>
 
 
- This will produce a jar at **phyloDB/build/libs** directory. The phylodb project contains the api. **Note:**. for this example to work, the key ```spring.data.neo4j.uri```, in ```application.properties``` file , must have the value ```bolt://database_host:7687```, where **database_host** must be replaceable for the host of the database.
+ This will produce a jar at **phyloDB/build/libs** directory. The phylodb project contains the api. **Note:** for this example to work, the key ```spring.data.neo4j.uri```, in ```application.properties``` file , must have the value ```bolt://database_host:7687```, where **database_host** must be replaced for the host of the database.
 
 ## 2. OR using command line ##
 1. Download the source code of phyloDB. This will produce the file *phyloDB-master.zip*.
