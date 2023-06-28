@@ -3,7 +3,7 @@ deploy and run different inference and visualization optimizing algorithms over 
 
 | Endpoints      | HTTP Methods |
 | ----------- | ----------- |
-| /users	      | GET       |
+| [/users](https://github.com/phyloviz/phyloDB/wiki/API-Users#get-users)	      | GET       |
 | /users/{user}	   | GET, PUT, DELETE      |
 |/projects | GET, POST |
 |/projects/{project} |	GET, PUT, DELETE |
