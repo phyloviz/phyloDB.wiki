@@ -7,8 +7,8 @@ deploy and run different inference and visualization optimizing algorithms over 
 | /users/{user}	   | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Users#get-users), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Users#put-usersuser), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Users#delete-usersuser)      |
 |/projects | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Users#delete-usersuser), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Projects#post-projects) |
 |/projects/{project} |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Projects#get-projectsproject), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Projects#put-projectsproject), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Projects#delete-projectsproject) |
-|/projects/{project}/datasets | GET, POST |
-|/projects/{project}/datasets/{dataset} | GET, PUT, DELETE|
+|/projects/{project}/datasets | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#get-projectsprojectdatasets), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#post-projectsprojectdatasets) |
+|/projects/{project}/datasets/{dataset} | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#get-projectsprojectdatasetsdataset), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#put-projectsprojectdatasetsdataset), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Datasets#delete-projectsprojectdatasetsdataset)|
 |/projects/{project}/datasets/{dataset}/profiles | GET |
 |/projects/{project}/datasets/{dataset}/profiles/{profile} | GET, PUT, DELETE |
 |/projects/{project}/datasets/{dataset}/profiles/files |	GET, PUT, POST |
