@@ -19,9 +19,9 @@ deploy and run different inference and visualization optimizing algorithms over 
 |/projects/{project}/datasets/{dataset}/inferences/{inference}	|  [GET](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#get-projectsprojectdatasetsdatasetinferencesinference), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#delete-projectsprojectdatasetsdatasetinferencesinference) |
 |/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations	|	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#get-projectsprojectdatasetsdatasetinferencesinferencevisualizations) |
 |/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations/{visualization}  |  [GET](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#get-projectsprojectdatasetsdatasetinferencesinferencevisualizationsvisualization), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#delete-projectsprojectdatasetsdatasetinferencesinferencevisualizationsvisualization) |
-|/projects/{project}/jobs |			GET, POST |
-|/projects/{project}/jobs/{job}		| DELETE |
-|/taxa	| GET |
+|/projects/{project}/jobs |			[GET](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#get-projectsprojectjobs), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#post-projectsprojectjobs) |
+|/projects/{project}/jobs/{job}		| [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#delete-projectsprojectjobsjob) |
+|/taxa	| [GET](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#get-taxa) |
 |/taxa/{taxon}	 | GET, PUT, DELETE |
 |/taxa/{taxon}/loci	|	GET |
 |/taxa/{taxon}/loci/{locus} | GET, PUT, DELETE |
