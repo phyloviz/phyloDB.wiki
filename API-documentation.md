@@ -14,11 +14,11 @@ deploy and run different inference and visualization optimizing algorithms over 
 |/projects/{project}/datasets/{dataset}/profiles/files |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#get-projectsprojectdatasetsdatasetprofilesfiles), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#put-projectsprojectdatasetsdatasetprofilesfiles), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Profiles#post-projectsprojectdatasetsdatasetprofilesfiles) |
 |/projects/{project}/datasets/{dataset}/isolates |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#get-projectsprojectdatasetsdatasetisolates) |
 |/projects/{project}/datasets/{dataset}/isolates/{isolate} |	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#get-projectsprojectdatasetsdatasetisolatesisolate), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#put-projectsprojectdatasetsdatasetisolatesisolate), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#delete-projectsprojectdatasetsdatasetisolatesisolate)|
-|/projects/{project}/datasets/{dataset}/isolates/files	| GET, PUT, POST |
-|/projects/{project}/datasets/{dataset}/inferences	| GET, POST |
-|/projects/{project}/datasets/{dataset}/inferences/{inference}	|  GET, DELETE |
-|/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations	|	GET |
-|/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations/{visualization}  |  GET, DELETE |
+|/projects/{project}/datasets/{dataset}/isolates/files	| [GET](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#get-projectsprojectdatasetsdatasetisolatesfiles), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#put-projectsprojectdatasetsdatasetisolatesfiles), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Isolates#post-projectsprojectdatasetsdatasetisolatesfiles) |
+|/projects/{project}/datasets/{dataset}/inferences	| [GET](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#get-projectsprojectdatasetsdatasetinferences), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#post-projectsprojectdatasetsdatasetinferences) |
+|/projects/{project}/datasets/{dataset}/inferences/{inference}	|  [GET](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#get-projectsprojectdatasetsdatasetinferencesinference), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Inferences#delete-projectsprojectdatasetsdatasetinferencesinference) |
+|/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations	|	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#get-projectsprojectdatasetsdatasetinferencesinferencevisualizations) |
+|/projects/{project}/datasets/{dataset}/inferences/{inference}/visualizations/{visualization}  |  [GET](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#get-projectsprojectdatasetsdatasetinferencesinferencevisualizationsvisualization), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Visualizations#delete-projectsprojectdatasetsdatasetinferencesinferencevisualizationsvisualization) |
 |/projects/{project}/jobs |			GET, POST |
 |/projects/{project}/jobs/{job}		| DELETE |
 |/taxa	| GET |
