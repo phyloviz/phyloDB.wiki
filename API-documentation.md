@@ -24,8 +24,8 @@ deploy and run different inference and visualization optimizing algorithms over 
 |/taxa	| [GET](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#get-taxa) |
 |/taxa/{taxon}	 | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#get-taxataxon), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#put-taxataxon), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#delete-taxataxon) |
 |/taxa/{taxon}/loci	|	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Locus#get-taxataxonloci) |
-|/taxa/{taxon}/loci/{locus} | GET, PUT, DELETE |
-|/taxa/{taxon}/loci/{locus}/alleles |		GET|
+|/taxa/{taxon}/loci/{locus} | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Locus#get-taxataxonlocilocus), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Locus#put-taxataxonlocilocus), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Locus#delete-taxataxonlocilocus) |
+|/taxa/{taxon}/loci/{locus}/alleles |		[GET](https://github.com/phyloviz/phyloDB/wiki/API-Alleles#get-taxataxonlocilocusalleles)|
 |/taxa/{taxon}/loci/{locus}/alleles/{allele}	| GET, PUT, DELETE |
 |/taxa/{taxon}/loci/{locus}/alleles/files |	GET, PUT, POST |
 |/taxa/{taxon}/schemas	|	GET|
