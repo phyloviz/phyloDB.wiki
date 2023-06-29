@@ -22,8 +22,8 @@ deploy and run different inference and visualization optimizing algorithms over 
 |/projects/{project}/jobs |			[GET](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#get-projectsprojectjobs), [POST](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#post-projectsprojectjobs) |
 |/projects/{project}/jobs/{job}		| [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Jobs#delete-projectsprojectjobsjob) |
 |/taxa	| [GET](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#get-taxa) |
-|/taxa/{taxon}	 | GET, PUT, DELETE |
-|/taxa/{taxon}/loci	|	GET |
+|/taxa/{taxon}	 | [GET](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#get-taxataxon), [PUT](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#put-taxataxon), [DELETE](https://github.com/phyloviz/phyloDB/wiki/API-Taxa#delete-taxataxon) |
+|/taxa/{taxon}/loci	|	[GET](https://github.com/phyloviz/phyloDB/wiki/API-Locus#get-taxataxonloci) |
 |/taxa/{taxon}/loci/{locus} | GET, PUT, DELETE |
 |/taxa/{taxon}/loci/{locus}/alleles |		GET|
 |/taxa/{taxon}/loci/{locus}/alleles/{allele}	| GET, PUT, DELETE |
