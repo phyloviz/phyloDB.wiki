@@ -1,3 +1,6 @@
+These uses view shows how modules depend on each other and which
+modules can be affected by changes in other modules. 
+
 ## Uses Keys
 <p align="center"><img src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/phylodb-uses-keys.png"/></p>
 
