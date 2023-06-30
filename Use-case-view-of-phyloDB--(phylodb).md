@@ -1,4 +1,4 @@
-These uses view shows how modules depend on each other and which
+These use case view shows how modules depend on each other and which
 modules can be affected by changes in other modules. 
 
 ## Uses Keys
