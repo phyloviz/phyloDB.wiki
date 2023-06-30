@@ -40,6 +40,6 @@
 
 ***
 
-**<h2>Authentication</h2>**
-* [Authentication](https://github.com/phyloviz/phyloDB/wiki/Authentication)
+**<h2>[Authentication](https://github.com/phyloviz/phyloDB/wiki/Authentication)</h2>**
+
 
