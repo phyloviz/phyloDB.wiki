@@ -7,6 +7,8 @@ phylogenetic analyses as well as their relationships. Other entities such as
 users and projects are introduced to support user and project management,
 including authorization and data versioning.
 
+The [Coordinate](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#coordinate) concept is to describe the  coordinates for a given visualization [algorithm](https://github.com/phyloviz/phyloDB/wiki/Algorithms).
+
 
 <p align="center">
   <img src="https://github.com/phyloviz/PhyloDB/blob/master/wiki/images/phylodb-datamodel.png">
