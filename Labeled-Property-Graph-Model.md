@@ -30,7 +30,7 @@ In the data model this is expressed with the relationship 'HAS' between Isolate 
 In practice the information about a given isolate has several ancillary data associated.
 Since an isolate may be associated to an allelic profile, there is also a relationship 'HAS' between Isolate Details and Profile.
 
-Other entities such as User, [Project](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#project), [User](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#user), [UserDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#userdetails), [ProjectDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#projectdetails) are introduced to support user and project management, including authorization and data versioning.
+Other entities such as [User](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#user), [Project](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#project),  [UserDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#userdetails), [ProjectDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#projectdetails) are introduced to support user and project management, including authorization and data versioning.
 
 ## Taxon
 * Properties: 
