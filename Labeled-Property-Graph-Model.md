@@ -20,9 +20,15 @@ The main concepts found in phylogenetic data are loci (group of [Locus](https://
 A [Taxon](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#taxon) or taxonomic unit has several associated loci, represented in the data model as depicted in the previous Figure by the relationship 'CONTAINS' between concepts Taxon and Locus.
 Moreover, the fact that a locus denotes a region where alleles occur is represented by the relationship 'CONTAINS' between concepts 'Locus' and 'Allele'. All these concepts have also a relationship 'CONTAINS_DETAILS' with the respective concepts, i. e., [TaxonDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#taxondetails), [LocusDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#locusdetails), [AlleleDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#alleledetails), [SchemaDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#schemadetails), [ProfileDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#profiledetails) and [IsolateDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#isolatedetails).
 
-Typing schemas can rely on several loci to characterize different allelic profiles, and this is expressed in the data model by the relationship 'HAS' between Schema Details and Locus.
+Typing schemas can rely on several loci to characterise different allelic profiles, and this is expressed in the data model by the relationship 'HAS' between Schema Details and Locus.
 Allelic profiles belong to a specific dataset as described by the relationship 'CONTAINS' between [Dataset](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#dataset) and Profile.
-These profiles follow the same schema, therefore they should be related to the typing method used, and hence the 'HAS' relationship between  Dataset  and Schema.
+These profiles follow the same schema, therefore they should be related to the typing method used, and hence the 'HAS' relationship between  Dataset  and Schema. It also exists the concept [DatasetDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#datasetdetails).
+
+An isolate can be associated with typing information and a set of Ancillary details.
+[Ancillary](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#ancillary) data include information about the place where the microorganism was isolated, the environment, the host, and other possible contextual details.
+In the data model this is expressed with the relationship 'HAS' between Isolate Details and 'Ancillary'.
+In practice the information about a given isolate has several ancillary data associated.
+Since an isolate may be associated to an allelic profile, there is also a relationship 'HAS' between Isolate Details and Profile.
 
 
 
