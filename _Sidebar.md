@@ -31,7 +31,7 @@
    * [Uses](https://github.com/phyloviz/PhyloDB/wiki/Uses-(phylodb))
    * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(phylodb))
    * [Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(phylodb))
-* Algorithms
+* [Algorithms](https://github.com/phyloviz/phyloDB/wiki/Algorithms)
    * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(algorithms))
    * [Uses](https://github.com/phyloviz/PhyloDB/wiki/Uses-(algorithms))
    * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(algorithms))
