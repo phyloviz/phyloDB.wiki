@@ -7,9 +7,6 @@ phylogenetic analyses as well as their relationships. Other entities such as
 users and projects are introduced to support user and project management,
 including authorization and data versioning.
 
-The [Coordinate](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#coordinate) concept is to describe the  coordinates for a given visualization [algorithm](https://github.com/phyloviz/phyloDB/wiki/Algorithms).
-
-
 <p align="center">
   <img src="https://github.com/phyloviz/PhyloDB/blob/master/wiki/images/phylodb-datamodel.png">
 </p>
@@ -33,6 +30,9 @@ In practice the information about a given isolate has several ancillary data ass
 Since an isolate may be associated to an allelic profile, there is also a relationship 'HAS' between Isolate Details and Profile.
 
 Other entities such as [User](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#user), [Project](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#project),  [UserDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#userdetails), [ProjectDetails](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#projectdetails) are introduced to support user and project management, including authorization and data versioning.
+
+
+The [Coordinate](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model#coordinate) concept is to describe the  coordinates for a given visualization [algorithm](https://github.com/phyloviz/phyloDB/wiki/Algorithms).
 
 ## Taxon
 * Properties: 
