@@ -1,6 +1,6 @@
 # Graph Model
 
-phyloDB a graph data model which is represented in next Figure. This
+phyloDB rely on a graph data model which is represented in next Figure. This
 model is built from a subset of the concepts and properties defined in the
 TypOn ontology [1, 2], allowing the representation of the main entities in
 phylogenetic analyses as well as their relationships. Other entities such as
