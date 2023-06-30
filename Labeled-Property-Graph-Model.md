@@ -1,4 +1,13 @@
 # Graph Model
+
+phyloDB a graph data model which is represented in next Figure. This
+model is built from a subset of the concepts and properties defined in the
+TypOn ontology [1, 2], allowing the representation of the main entities in
+phylogenetic analyses as well as their relationships. Other entities such as
+users and projects are introduced to support user and project management,
+including authorization and data versioning.
+
+
 <p align="center">
   <img src="https://github.com/phyloviz/PhyloDB/blob/master/wiki/images/phylodb-datamodel.png">
 </p>
@@ -214,3 +223,11 @@ This architecture follows the concepts presented in [Neo4j documentation](https:
   * role (_String_) - User role.
 * Restrictions:
   * role must be either 'user' or 'admin'.
+
+[1]  J. Almeida, J. Tiple, M. Ramirez, J. Melo-Cristino, C. Vaz, A. P. Francisco, J. A. Carriço, An Ontology
+and a REST API for Sequence Based Microbial Typing Data, in: A. T. Freitas, A. Navarro (Eds.),
+Bioinformatics for Personalized Medicine, Springer Berlin Heidelberg, Berlin, Heidelberg, 2012, pp. 21–
+28.
+[2] C. Vaz, A. P. Francisco, M. Silva, K. A. Jolley, J. E. Bray, H. Pouseele, J. Rothganger, M. Ramirez,
+J. A. Carriço, Typon: the microbial typing ontology, Journal of Biomedical Semantics 5 (1) (2014) 43.
+doi:10.1186/2041-1480-5-43.
