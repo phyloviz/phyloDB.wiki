@@ -24,7 +24,7 @@
 
 ***
 
-**<h2>Architecture</h2>**
+**<h2>[Architecture](https://github.com/phyloviz/phyloDB/wiki/Architecture)</h2>**
 * PhyloDB
    * [Data Model](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model)
    * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(phylodb))
