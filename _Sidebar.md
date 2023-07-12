@@ -28,8 +28,7 @@
    * [PhyloDB Data Model](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model)
    *  PhyloDB Architectural Views
         * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(phylodb))
-        * [Use Case View](https://github.com/phyloviz/phyloDB/wiki/Use-case-view-of-phyloDB--(phylodb))
-        * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(phylodb))
+        * [Use Case View](https://github.com/phyloviz/phyloDB/wiki/Use-case-view-of-phyloDB--(phylodb))   
    * [PhyloDB Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(phylodb))
 * [Algorithms as Plugins](https://github.com/phyloviz/phyloDB/wiki/Algorithms)
    * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(algorithms))
