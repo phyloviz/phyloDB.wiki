@@ -29,7 +29,6 @@
    *  PhyloDB Architectural Views
         * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(phylodb))
         * [Use Case View](https://github.com/phyloviz/phyloDB/wiki/Use-case-view-of-phyloDB--(phylodb))   
-   * [PhyloDB Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(phylodb))
 * [Algorithms as Plugins](https://github.com/phyloviz/phyloDB/wiki/Algorithms)
    * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(algorithms))
    * [Uses](https://github.com/phyloviz/PhyloDB/wiki/Uses-(algorithms))
