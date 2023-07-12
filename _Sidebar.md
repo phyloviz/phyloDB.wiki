@@ -24,13 +24,13 @@
 
 ***
 
-**<h2>[Architecture](https://github.com/phyloviz/phyloDB/wiki/Architecture)</h2>**
-* PhyloDB
-   * [Data Model](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model)
-   * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(phylodb))
-   * [Use Case View](https://github.com/phyloviz/phyloDB/wiki/Use-case-view-of-phyloDB--(phylodb))
-   * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(phylodb))
-   * [Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(phylodb))
+**<h2>[Architecture] (https://github.com/phyloviz/phyloDB/wiki/Architecture)</h2>**
+   * [PhyloDB Data ModelData Model](https://github.com/phyloviz/PhyloDB/wiki/Labeled-Property-Graph-Model)
+   * [PhyloDB Architectural Views]
+        * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(phylodb))
+        * [Use Case View](https://github.com/phyloviz/phyloDB/wiki/Use-case-view-of-phyloDB--(phylodb))
+        * [Layered](https://github.com/phyloviz/PhyloDB/wiki/Layered-(phylodb))
+   * [PhyloDB Generalization](https://github.com/phyloviz/PhyloDB/wiki/Generalization-(phylodb))
 * [Algorithms](https://github.com/phyloviz/phyloDB/wiki/Algorithms)
    * [Decomposition](https://github.com/phyloviz/PhyloDB/wiki/Decomposition-(algorithms))
    * [Uses](https://github.com/phyloviz/PhyloDB/wiki/Uses-(algorithms))
