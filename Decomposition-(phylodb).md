@@ -1,5 +1,5 @@
-## Decomposition Keys
-<p align="center"><img src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/phylodb-decomposition-keys.png"/></p>
+The decomposition view shows modules and components structure and features the links (interfaces) between those elements.
+
 
 ## Overall Decomposition
 ![](https://github.com/phyloviz/phyloDB/blob/master/wiki/images/phylodb-decomposition.png)
@@ -21,3 +21,6 @@
 
 ## Utils Decomposition
 <p align="center"><img src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/phylodb-decomposition-utils.png"/></p>
+
+### Legend
+<p align="center"><img src="https://github.com/phyloviz/phyloDB/blob/master/wiki/images/phylodb-decomposition-keys.png"/></p>
