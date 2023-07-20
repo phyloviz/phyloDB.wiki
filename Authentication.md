@@ -20,4 +20,25 @@ In summary the phyloDB system relies on Google to perform authentication, theref
 
 ## Authentication using PHYLOViZ an identity provider
 
-For user authentication, the PHYLOViZ Web Platform utilizes the [Keycloak](https://www.keycloak.org/) server. Keycloak is an open-source software product that enables single sign-on with Identity and Access Management capabilities. It is configured to use the [OpenID Connect](https://openid.net/connect/) protocol.
+For user authentication, the PHYLOViZ Web Platform uses the [Keycloak](https://www.keycloak.org/) server. Keycloak is an open-source software product that enables single sign-on with Identity and Access Management capabilities. It is configured to use the [OpenID Connect](https://openid.net/connect/) protocol.
+
+In this case, to request the access token, the following step should be done:
+`` curl -d 'client_id=phylodb-client' -d "client_secret=..." -d 'username=...' --data-urlencode 'password=/...' -d 'grant_type=password' 'https://auth.phyloviz.net/realms/phyloviz-web-platform/protocol/openid-connect/token' ``
+
+This return a token with this format
+``{
+   "access_token" : "...",
+   "expires_in" : ...,
+   "not-before-policy" : .,
+   "refresh_expires_in" : ...,
+   "refresh_token" : "...",
+   "scope" : "profile email",
+   "session_state" : "...",
+   "token_type" : "Bearer"
+}```
+After this autenthication, with this access token it is possible to do requests to phyloDB, such as
+``curl -v --location --request GET 'http://localhost:8080/users?provider=phyloviz' --header "Authorization: Bearer $TOKEN" ``
+where ``TOKEN`` is the ``access_token``
+
+
+
