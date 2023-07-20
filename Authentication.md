@@ -35,10 +35,10 @@ This return a token with this format
    "scope" : "profile email",
    "session_state" : "...",
    "token_type" : "Bearer"
-}``
+} ``
 
 After this authentication, with this access token it is possible to do requests to phyloDB, such as
-``curl -v --location --request GET 'http://localhost:8080/users?provider=phyloviz' --header "Authorization: Bearer $TOKEN" ``
+``curl -v --location --request GET 'http://localhost:8080/users?provider=phyloviz' --header "Authorization: Bearer $TOKEN"``
 where ``TOKEN`` is the ``access_token``
 
 As observed in the previous request example, the access token must then be sent within the request to the application server, so it can authenticate the request. Moreover, the parameter "provider" must be included in the request to identify the identity provider.
