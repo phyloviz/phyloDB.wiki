@@ -19,3 +19,5 @@ There are three main components, namely the client application (user), the appli
 In summary the phyloDB system relies on Google to perform authentication, therefore the user performing the request must previously authenticate with Google, and concede at least the 'https://www.googleapis.com/auth/userinfo.email' scope permission. This authentication is not detailed here, however a guide to achieve this can be found [here](https://developers.google.com/identity/protocols/oauth2/openid-connect).
 
 ## Authentication using PHYLOViZ an identity provider
+
+For user authentication, the PHYLOViZ Web Platform utilizes the [Keycloak](https://www.keycloak.org/) server. Keycloak is an open-source software product that enables single sign-on with Identity and Access Management capabilities. It is configured to use the [OpenID Connect](https://openid.net/connect/) protocol.
