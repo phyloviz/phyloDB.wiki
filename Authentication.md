@@ -16,7 +16,7 @@ There are three main components, namely the client application (user), the appli
 
  The OAuth 2.0 APIs from Google, which conform to the OpenID Connect specification, is used to authenticate the users. Hence, the authorization server of the framework will rely on Google Identity Provider, which shall authenticate the client applications by any of the existing flows. Once the authentication process is completed, an identity token should be granted to the client application. It must then be sent within the request to the application server, so it can authenticate the request.
 
-In summary the phyloDB system relies on Google to perform authentication, therefore the user performing the request must previously authenticate with Google, and concede at least the 'https://www.googleapis.com/auth/userinfo.email' scope permission. This authentication is not detailed here, however a guide to achieve this can be found [here](https://developers.google.com/identity/protocols/oauth2/openid-connect).
+Using Google to perform authentication, the user performing the request must previously authenticate with Google, and concede at least the 'https://www.googleapis.com/auth/userinfo.email' scope permission. This authentication is not detailed here, however a guide to achieve this can be found [here](https://developers.google.com/identity/protocols/oauth2/openid-connect).
 
 ## Authentication using PHYLOViZ an identity provider
 
@@ -35,10 +35,13 @@ This return a token with this format
    "scope" : "profile email",
    "session_state" : "...",
    "token_type" : "Bearer"
-}```
-After this autenthication, with this access token it is possible to do requests to phyloDB, such as
+}``
+
+After this authentication, with this access token it is possible to do requests to phyloDB, such as
 ``curl -v --location --request GET 'http://localhost:8080/users?provider=phyloviz' --header "Authorization: Bearer $TOKEN" ``
 where ``TOKEN`` is the ``access_token``
+
+As observed in the previous request example, the access token must then be sent within the request to the application server, so it can authenticate the request. Moreover, the parameter "provider" must be included in the request to identify the identity provider.
 
 
 
