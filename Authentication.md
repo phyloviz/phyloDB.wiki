@@ -1,6 +1,6 @@
 An identity provider is a system that vouches for the identity of a user. The identity provider role is to authenticate a user and provide an authentication token to the service provider. Currently, phyloDB supports two identity providers, namely from Google and from Keycloak. The authentication in phyloDB follows the Bearer Token schema, which is detailed in [RFC 6750](https://tools.ietf.org/html/rfc6750). The  Bearer Token authentication schema specifies that, the requests must include the authorization header following by a space and then by the access token.
 
-Once a user is authenticated with a **provider**, it can now use the access token returned by the provider to authenticate in phyloDB. Furthermore, the query string the parameter "provider" must be included in the request to identify the identity provider, for example `https://...?provider=google`. Once the access token is received by the phyloDB application, it will introspect the token and validate it. A diagram of this process is shown below.
+Once a user is authenticated with a **provider**, it can now use the access token returned by the provider to authenticate in phyloDB. Furthermore, in the query string, the parameter "provider" must be included in the request to identify the identity provider, for example `https://...?provider=google`. Once the access token is received by the phyloDB application, it will introspect the token and validate it. A diagram of this process is shown below.
 
 <br>
 <br>
@@ -10,9 +10,9 @@ Once a user is authenticated with a **provider**, it can now use the access toke
 <br>
 <br>
 
-There are three main components, namely the client application (user), the application server (phyloDB), and the authorization server (ex: Google or Keycloak). It is assumed, that the client application already obtained the access token, thus step 1 starts by sending a request to the application server to perform a given operation. Once the application server receives it, the step 2 begins by sending a request to the authorization server to validate the token. Afterwards, in step 3 the authorization server validates the token, and sends a response to the application server. Finally, in step 4, the application proceeds with the operation, and sends a response to the client.
+There are three main components, namely the client application (user), the application server (phyloDB), and the authorization server (ex: Google or Keycloak). It is assumed that the client application has already obtained the access token, thus step 1 starts by sending a request to the application server to perform a given operation. Once the application server receives it, the step 2 begins by sending a request to the authorization server to validate the token. Afterwards, in step 3 the authorization server validates the token, and sends a response to the application server. Finally, in step 4, the application proceeds with the operation, and sends a response to the client.
 
-Currently, Phyloviz Web Platform is a client application that is deployed that is using this solution, namely with Keycloak as authorization server.
+Currently, Phyloviz Web Platform is a client application that is deployed and is using this solution, namely with Keycloak as authorization server.
 
 
 ## Authentication using google as an identity provider
