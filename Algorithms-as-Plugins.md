@@ -15,7 +15,8 @@ public abstract class Procedure {
   public GraphDatabaseService database;
   @Context
   public Log log;
-} ''
+} 
+```
   
 ### 2. 
 
