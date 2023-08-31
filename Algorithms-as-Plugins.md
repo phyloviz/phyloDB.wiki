@@ -16,7 +16,24 @@ public abstract class Procedure {
   @Context
   public Log log;
 } 
+
 ```
+
+It is also necessary to use the ``@Procedure`` annotation to be executed as a standard procedure. In this annotation, the ``value``property is responsible for defining the algorithm and the ``mode`` property to indicate if data can be written in the database.
+
+As an example, to add the goeBURST algorithm as a procedure it should be added the following code:
+
+```
+public class InferenceProcedure extends algorithm.utils.Procedure {
+  /*...*/
+  @Procedure(value="algorithms.inference.goeburst", mode=Mode.WRITE)
+  public void goeBURST(@Name("project") String project, @Name("dataset") String dataset, @Name("lvs") long lvs, @Name("inference") String inference){
+    InferenceService service = new InferenceService(database, log);
+    service.goeBURST(project, dataset, lvs);
+  }
+}
+   
+ ```
   
 ### 2. 
 
