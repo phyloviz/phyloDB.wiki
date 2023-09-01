@@ -35,9 +35,42 @@ public class InferenceProcedure extends algorithm.utils.Procedure {
    
  ```
   
-### 2. 
+### 2. Create a new Service
 
+Different services can be created by defining a sub-type of the ``Service`` type.  They have the responsibility of reading the input data from the database, computing the algorithm result and storing back to the database.
 
+```
+public abstract class Service {
+  public GraphDatabaseService database;
+  public Log log;
+
+  public Service(GraphDatabaseService database, Log log) {
+    this.database = database;
+    this.log = log;
+   }
+}
+
+```
+As an example, to add the goeBURST as a service it should be added the following code:
+
+```
+public void  goeBURST(String project, String dataset, String analysis, long lvs){
+  InferenceRepository repository = new InferenceRepository(database);
+  GoeBURST algorithm = new GoeBURST();
+  algorithm.init(project, dataset, analysis, lvs);
+  Matrix matrix;
+  try (Transaction tx1 = database.beginTx()) {
+    matrix = repository.read(tx1, project, dataset);
+    tx1.commit();
+  }
+  Inference inference = algorithm.compute(matrix);
+  try (Transaction tx2 = database.beginTx()) {
+    repository.write(tx2, inference);
+    tx2.commit();
+  }
+}
+```
+### 2. Create a new Repository
 
 Once implemented as described before, the algorithm can be compiled and packaged in a jar file, and deployed in the Neo4j **plugins** directory.
  
