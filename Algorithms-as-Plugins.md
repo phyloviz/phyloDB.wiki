@@ -85,5 +85,20 @@ public abstract class Repository<T, R> {
 ```
 such as the example of [``InferenceRepository``type](phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java)
 
-Once implemented as described before, the algorithm can be compiled and packaged in a jar file, and deployed in the Neo4j **plugins** directory.
+4. Create the plugin
+
+Once implemented the types described before, the algorithm can be compiled and packaged in a jar file as explained in [Algorithm jar section](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars), and deployed in the Neo4j **plugins** directory. 
+
+```
+   \$HOME\instance1
+      \db
+         \data
+         \logs
+         \plugins
+            algorithms-1.0.jar
+            apoc-5.9.0-core.jar
+            apoc-5.9.0-extended.jar
+      \app
+         \logs
+   ```
  
