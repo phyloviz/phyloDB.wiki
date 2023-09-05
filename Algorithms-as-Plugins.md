@@ -72,5 +72,18 @@ public void  goeBURST(String project, String dataset, String analysis, long lvs)
 ```
 ### 2. Create a new Repository
 
+The reading and writing of data are accomplished by using the methods provided by the ``Repository`` layer.
+
+To provide a way to retrieve and store a certain type of data would must define a sub-type of ``Repository`` 
+
+```
+public abstract class Repository<T, R> {
+  /*...*/
+  public abstract  R read(Transaction tx, String... params) throws Exception;
+  public abstract void write(Transaction tx, T param);
+}
+```
+such as the example of ``InferenceRepository`` type``phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java``
+
 Once implemented as described before, the algorithm can be compiled and packaged in a jar file, and deployed in the Neo4j **plugins** directory.
  
