@@ -1,5 +1,6 @@
-**<h1>[Home](https://github.com/phyloviz/phyloDB/wiki)</h1>**
-
+**<h1>[Introduction] (https://github.com/phyloviz/phyloDB)</h1>** 
+***
+**<h2>[PhyloDB overall]((https://github.com/phyloviz/phyloDB/wiki)</h2>**  
 ***
   **<h2>[Deployment guide](https://github.com/phyloviz/phyloDB/wiki/Deployment-guide)</h2>**
   1. [phyloDB and Algorithms Jars](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars)
