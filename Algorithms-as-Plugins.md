@@ -4,7 +4,7 @@ These procedures can take arguments, perform operations on the database and retu
 
 Plugins, intended to extend Neo4j to support inference and vizualization algorithms will be available as **procedures**.
 
-To implement an algorithm as a plugin, it must be taken the following steps:
+To implement an algorithm as a plugin (we will exemplify with goeBURST), it must be taken the following steps:
 
 ### 1. Create a new Procedure
 Different procedures can be added by creating a sub-type of the ``Procedure`` type
@@ -18,10 +18,10 @@ public abstract class Procedure {
 } 
 
 ```
+Thus, for our example, we should define the new ``InferenceProcedure`` type.
 This new type should be defined in the context of the algorithms project.
 It is also necessary to use the ``@Procedure`` annotation to be executed as a standard procedure. In this annotation, the ``value``property is responsible for defining the algorithm and the ``mode`` property to indicate if data can be written in the database.
 
-As an example, to add the goeBURST algorithm as a procedure it should be added the following code:
 
 ```
 public class InferenceProcedure extends algorithm.utils.Procedure {
@@ -51,7 +51,7 @@ public abstract class Service {
 }
 
 ```
-As an example, to add the goeBURST as a service it should be added the following code:
+In the context of our example, it must be defined a new InferenceService type as following code:
 
 
 ```
@@ -89,7 +89,7 @@ public abstract class Repository<T, R> {
 }
 ```
 such as the example of [``InferenceRepository``type](https://github.com/phyloviz/phyloDB/blob/master/phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java)
-
+that it necessary to add goeBURST algorithm as a plugin.
 ### 4. Create the plugin
 
 Once implemented the types described before, the algorithm can be compiled and packaged in a jar file as explained in [Algorithm jar section](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars), and deployed in the Neo4j **plugins** directory. 
