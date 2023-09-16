@@ -19,7 +19,7 @@ public abstract class Procedure {
 
 ```
 Thus, for our example, we should define the new ``InferenceProcedure`` type.
-This new type should be defined in the context of the [algorithms package](https://github.com/phyloviz/phyloDB/tree/master/algorithms).
+This new type should be defined in the context of the [algorithms library](https://github.com/phyloviz/phyloDB/tree/master/algorithms).
 It is also necessary to use the ``@Procedure`` annotation to be executed as a standard procedure. In this annotation, the ``value``property is responsible for defining the algorithm and the ``mode`` property to indicate if data can be written in the database.
 
 
@@ -74,13 +74,13 @@ public class InferenceService extends Service{
   }
 }
 ```
-This new type should be defined in the context of the algorithms package.
+This new type should be defined in the context of the algorithms library.
 ### 2. Create a new Repository
 
 The reading and writing of data are accomplished by using the methods provided by the ``Repository`` layer.
 
 To provide a way to retrieve and store a certain type of data would must define a sub-type of ``Repository``.
-This new type should be defined in the context of the algorithms package. 
+This new type should be defined in the context of the algorithms library. 
 
 ```
 public abstract class Repository<T, R> {
