@@ -18,7 +18,7 @@ public abstract class Procedure {
 } 
 
 ```
-
+This new type should be defined in the context of the algorithms project.
 It is also necessary to use the ``@Procedure`` annotation to be executed as a standard procedure. In this annotation, the ``value``property is responsible for defining the algorithm and the ``mode`` property to indicate if data can be written in the database.
 
 As an example, to add the goeBURST algorithm as a procedure it should be added the following code:
@@ -53,20 +53,24 @@ public abstract class Service {
 ```
 As an example, to add the goeBURST as a service it should be added the following code:
 
+
 ```
-public void  goeBURST(String project, String dataset, String analysis, long lvs){
-  InferenceRepository repository = new InferenceRepository(database);
-  GoeBURST algorithm = new GoeBURST();
-  algorithm.init(project, dataset, analysis, lvs);
-  Matrix matrix;
-  try (Transaction tx1 = database.beginTx()) {
-    matrix = repository.read(tx1, project, dataset);
-    tx1.commit();
-  }
-  Inference inference = algorithm.compute(matrix);
-  try (Transaction tx2 = database.beginTx()) {
-    repository.write(tx2, inference);
-    tx2.commit();
+public class InferenceService extends Service{
+/*...*/
+  public void  goeBURST(String project, String dataset, String analysis, long lvs){
+    InferenceRepository repository = new InferenceRepository(database);
+    GoeBURST algorithm = new GoeBURST();
+    algorithm.init(project, dataset, analysis, lvs);
+    Matrix matrix;
+    try (Transaction tx1 = database.beginTx()) {
+      matrix = repository.read(tx1, project, dataset);
+      tx1.commit();
+    }
+    Inference inference = algorithm.compute(matrix);
+    try (Transaction tx2 = database.beginTx()) {
+      repository.write(tx2, inference);
+      tx2.commit();
+    }
   }
 }
 ```
@@ -74,7 +78,8 @@ public void  goeBURST(String project, String dataset, String analysis, long lvs)
 
 The reading and writing of data are accomplished by using the methods provided by the ``Repository`` layer.
 
-To provide a way to retrieve and store a certain type of data would must define a sub-type of ``Repository`` 
+To provide a way to retrieve and store a certain type of data would must define a sub-type of ``Repository``.
+This new type should be defined in the context of the algorithms project. 
 
 ```
 public abstract class Repository<T, R> {
