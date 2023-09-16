@@ -83,7 +83,7 @@ public abstract class Repository<T, R> {
   public abstract void write(Transaction tx, T param);
 }
 ```
-such as the example of [``InferenceRepository``type](phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java)
+such as the example of [``InferenceRepository``type](https://github.com/phyloviz/phyloDB/blob/master/phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java)
 
 ### 4. Create the plugin
 
