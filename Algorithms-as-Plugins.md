@@ -19,7 +19,6 @@ public abstract class Procedure {
 
 ```
 Thus, for our example, we should define the new ``InferenceProcedure`` type.
-This new type should be defined in the context of the [algorithms library](https://github.com/phyloviz/phyloDB/tree/master/algorithms).
 It is also necessary to use the ``@Procedure`` annotation to be executed as a standard procedure. In this annotation, the ``value``property is responsible for defining the algorithm and the ``mode`` property to indicate if data can be written in the database.
 
 
@@ -74,13 +73,13 @@ public class InferenceService extends Service{
   }
 }
 ```
-This new type should be defined in the context of the algorithms library.
+
 ### 2. Create a new Repository
 
 The reading and writing of data are accomplished by using the methods provided by the ``Repository`` layer.
 
 To provide a way to retrieve and store a certain type of data would must define a sub-type of ``Repository``.
-This new type should be defined in the context of the algorithms library. 
+
 
 ```
 public abstract class Repository<T, R> {
@@ -92,8 +91,7 @@ public abstract class Repository<T, R> {
 such as the example of [``InferenceRepository``type](https://github.com/phyloviz/phyloDB/blob/master/phylodb/src/main/java/pt/ist/meic/phylodb/analysis/inference/InferenceRepository.java)
 that it necessary to add goeBURST algorithm as a plugin.
 ### 4. Create the plugin
-
-Once implemented the types described before, the algorithm can be compiled and packaged in a jar file as explained in [Algorithm jar section](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars), and deployed in the Neo4j **plugins** directory. 
+If the implementation just described is added to the existing algorithms library, a new version of this library can be created by following the build instructions explained in [Algorithm jar section](https://github.com/phyloviz/phyloDB/wiki/phylodb-and-Algorithms-Jars) ). It is also possible to define them as an extension to the algorithms library, producing a new separated jar as usual. In both cases, the new library jar must be added to the plugins directory of Neo4j along with required dependencies. 
 
 ```
    \$HOME\instance1
