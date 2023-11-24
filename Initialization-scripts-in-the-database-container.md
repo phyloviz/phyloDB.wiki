@@ -42,4 +42,3 @@ We can then observe the result.
 
 4. In the ```neo4j``` console, insert login access data by running this script (https://github.com/phyloviz/phyloDB/blob/master/scripts/init/init_data.cypher). The `provider` and `id` should be updated with actual email providers and accounts (e.g., `provider: 'google'` and `id: 'your.email@gmail.com'`).
 
-There is a [video](https://www.youtube.com/watch?v=RWTc_ltefgU) which demonstrates how to deploy.
