@@ -56,7 +56,7 @@ curl --location --request GET 'http://localhost:8080/projects/8fdaea41-23ca-42cc
 {
    "analysis": String - "inference" or "visualization"
    "algorithm": String
-   "parameters" Object[]
+   "parameters": Object[]
 }
 ```
   * **Example:**
@@ -67,7 +67,7 @@ curl --location --request POST 'http://localhost:8080/projects/8fdaea41-23ca-42c
 --data-raw '{
    "analysis": "inference",
    "algorithm": "goeburst",
-   "parameters" ["eb6e9c65-8230-4b75-9ecf-d7d453b67102", 3]
+   "parameters": ["eb6e9c65-8230-4b75-9ecf-d7d453b67102", 3]
 }'
 ```
 
